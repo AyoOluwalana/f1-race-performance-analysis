@@ -1,0 +1,389 @@
+year,round,race_name,driver_name,code,constructor_name,qualifying_position,q1,q2,q3,positionOrder,points,status,qualifying_to_race_change,pole_to_win
+2007,1,Australian Grand Prix,Kimi Räikkönen,RAI,Ferrari,1,1:26.644,1:25.644,1:26.072,1,10.0,Finished,0,True
+2007,2,Malaysian Grand Prix,Felipe Massa,MAS,Ferrari,1,1:35.340,1:34.454,1:35.043,5,4.0,Finished,-4,False
+2007,3,Bahrain Grand Prix,Felipe Massa,MAS,Ferrari,1,1:32.443,1:31.359,1:32.652,1,10.0,Finished,0,True
+2007,4,Spanish Grand Prix,Felipe Massa,MAS,Ferrari,1,1:21.375,1:20.597,1:21.421,1,10.0,Finished,0,True
+2007,5,Monaco Grand Prix,Fernando Alonso,ALO,McLaren,1,1:16.059,1:15.431,1:15.726,1,10.0,Finished,0,True
+2007,6,Canadian Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:16.576,1:15.486,1:15.707,1,10.0,Finished,0,True
+2007,7,United States Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:12.563,1:12.065,1:12.331,1,10.0,Finished,0,True
+2007,8,French Grand Prix,Felipe Massa,MAS,Ferrari,1,1:15.303,1:14.822,1:15.034,2,8.0,Finished,-1,False
+2007,9,British Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:19.885,1:19.400,1:19.997,3,6.0,Finished,-2,False
+2007,10,European Grand Prix,Kimi Räikkönen,RAI,Ferrari,1,1:31.522,1:31.237,1:31.450,14,0.0,Hydraulics,-13,False
+2007,11,Hungarian Grand Prix,Fernando Alonso,ALO,McLaren,1,1:20.425,1:19.661,1:19.674,4,5.0,Finished,-3,False
+2007,12,Turkish Grand Prix,Felipe Massa,MAS,Ferrari,1,1:27.488,1:27.039,1:27.329,1,10.0,Finished,0,True
+2007,13,Italian Grand Prix,Fernando Alonso,ALO,McLaren,1,1:21.718,1:21.356,1:21.997,1,10.0,Finished,0,True
+2007,14,Belgian Grand Prix,Kimi Räikkönen,RAI,Ferrari,1,1:46.242,1:45.070,1:45.994,1,10.0,Finished,0,True
+2007,15,Japanese Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:25.489,1:24.753,1:25.368,1,10.0,Finished,0,True
+2007,16,Chinese Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:35.798,1:35.898,1:35.908,19,0.0,Spun off,-18,False
+2007,17,Brazilian Grand Prix,Felipe Massa,MAS,Ferrari,1,1:12.303,1:12.374,1:11.931,2,8.0,Finished,-1,False
+2008,1,Australian Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:26.572,1:25.187,1:26.714,1,10.0,Finished,0,True
+2008,2,Malaysian Grand Prix,Felipe Massa,MAS,Ferrari,1,1:35.347,1:34.412,1:35.748,19,0.0,Spun off,-18,False
+2008,3,Bahrain Grand Prix,Robert Kubica,KUB,BMW Sauber,1,1:32.893,1:31.745,1:33.096,3,6.0,Finished,-2,False
+2008,4,Spanish Grand Prix,Kimi Räikkönen,RAI,Ferrari,1,1:20.701,1:20.784,1:21.813,1,10.0,Finished,0,True
+2008,5,Turkish Grand Prix,Felipe Massa,MAS,Ferrari,1,1:25.994,1:26.192,1:27.617,1,10.0,Finished,0,True
+2008,6,Monaco Grand Prix,Felipe Massa,MAS,Ferrari,1,1:15.190,1:15.110,1:15.787,3,6.0,Finished,-2,False
+2008,7,Canadian Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:16.909,1:17.034,1:17.886,19,0.0,Collision,-18,False
+2008,8,French Grand Prix,Kimi Räikkönen,RAI,Ferrari,1,1:15.133,1:15.161,1:16.449,2,8.0,Finished,-1,False
+2008,9,British Grand Prix,Heikki Kovalainen,KOV,McLaren,1,1:19.957,1:19.597,1:21.049,5,4.0,+1 Lap,-4,False
+2008,10,German Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:15.218,1:14.603,1:15.666,1,10.0,Finished,0,True
+2008,11,Hungarian Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:19.376,1:19.473,1:20.899,5,4.0,Finished,-4,False
+2008,12,European Grand Prix,Felipe Massa,MAS,Ferrari,1,1:38.176,1:37.859,1:38.989,1,10.0,Finished,0,True
+2008,13,Belgian Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:46.887,1:46.088,1:47.338,3,6.0,Finished,-2,False
+2008,14,Italian Grand Prix,Sebastian Vettel,VET,Toro Rosso,1,1:35.464,1:35.837,1:37.555,1,10.0,Finished,0,True
+2008,15,Singapore Grand Prix,Felipe Massa,MAS,Ferrari,1,1:44.519,1:44.014,1:44.801,13,0.0,Finished,-12,False
+2008,16,Japanese Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:18.071,1:17.462,1:18.404,12,0.0,Finished,-11,False
+2008,17,Chinese Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:35.566,1:34.947,1:36.303,1,10.0,Finished,0,True
+2008,18,Brazilian Grand Prix,Felipe Massa,MAS,Ferrari,1,1:11.830,1:11.875,1:12.368,1,10.0,Finished,0,True
+2009,1,Australian Grand Prix,Jenson Button,BUT,Brawn,1,1:25.211,1:24.855,1:26.202,1,10.0,Finished,0,True
+2009,2,Malaysian Grand Prix,Jenson Button,BUT,Brawn,1,1:35.058,1:33.784,1:35.181,1,5.0,Finished,0,True
+2009,3,Chinese Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:36.565,1:35.130,1:36.184,1,10.0,Finished,0,True
+2009,4,Bahrain Grand Prix,Jarno Trulli,TRU,Toyota,1,1:32.799,1:32.671,1:33.431,3,6.0,Finished,-2,False
+2009,5,Spanish Grand Prix,Jenson Button,BUT,Brawn,1,1:20.707,1:20.192,1:20.527,1,10.0,Finished,0,True
+2009,6,Monaco Grand Prix,Jenson Button,BUT,Brawn,1,1:15.210,1:15.016,1:14.902,1,10.0,Finished,0,True
+2009,7,Turkish Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:27.330,1:27.016,1:28.316,3,6.0,Finished,-2,False
+2009,8,British Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:18.685,1:18.119,1:19.509,1,10.0,Finished,0,True
+2009,9,German Grand Prix,Mark Webber,WEB,Red Bull,1,1:31.257,1:38.038,1:32.230,1,10.0,Finished,0,True
+2009,10,Hungarian Grand Prix,Fernando Alonso,ALO,Renault,1,1:21.313,1:20.826,1:21.569,18,0.0,Wheel,-17,False
+2009,11,European Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:38.649,1:38.182,1:39.489,2,8.0,Finished,-1,False
+2009,12,Belgian Grand Prix,Giancarlo Fisichella,FIS,Force India,1,1:45.102,1:44.667,1:46.308,2,8.0,Finished,-1,False
+2009,13,Italian Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:23.375,1:22.973,1:24.066,12,0.0,Accident,-11,False
+2009,14,Singapore Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:46.977,1:46.657,1:47.891,1,10.0,Finished,0,True
+2009,15,Japanese Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:30.883,1:30.341,1:32.160,1,10.0,Finished,0,True
+2009,16,Brazilian Grand Prix,Rubens Barrichello,BAR,Brawn,1,1:24.100,1:21.659,1:19.576,8,1.0,Finished,-7,False
+2009,17,Abu Dhabi Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:39.873,1:39.695,1:40.948,19,0.0,Brakes,-18,False
+2010,1,Bahrain Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:55.029,1:53.883,1:54.101,4,12.0,Finished,-3,False
+2010,2,Australian Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:24.774,1:24.096,1:23.919,17,0.0,Wheel,-16,False
+2010,3,Malaysian Grand Prix,Mark Webber,WEB,Red Bull,1,1:51.886,1:48.210,1:49.327,2,18.0,Finished,-1,False
+2010,4,Chinese Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:36.317,1:35.280,1:34.558,6,8.0,Finished,-5,False
+2010,5,Spanish Grand Prix,Mark Webber,WEB,Red Bull,1,1:21.412,1:20.655,1:19.995,1,25.0,Finished,0,True
+2010,6,Monaco Grand Prix,Mark Webber,WEB,Red Bull,1,1:15.035,1:14.462,1:13.826,1,25.0,Finished,0,True
+2010,7,Turkish Grand Prix,Mark Webber,WEB,Red Bull,1,1:27.500,1:26.818,1:26.295,3,15.0,Finished,-2,False
+2010,8,Canadian Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:15.889,1:15.528,1:15.105,1,25.0,Finished,0,True
+2010,9,European Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:38.324,1:38.015,1:37.587,1,25.0,Finished,0,True
+2010,10,British Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:30.841,1:30.480,1:29.615,7,6.0,Finished,-6,False
+2010,11,German Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:15.152,1:14.249,1:13.791,3,15.0,Finished,-2,False
+2010,12,Hungarian Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:20.417,1:19.573,1:18.773,3,15.0,Finished,-2,False
+2010,13,Belgian Grand Prix,Mark Webber,WEB,Red Bull,1,1:57.352,1:47.253,1:45.778,2,18.0,Finished,-1,False
+2010,14,Italian Grand Prix,Fernando Alonso,ALO,Ferrari,1,1:22.646,1:22.297,1:21.962,1,25.0,Finished,0,True
+2010,15,Singapore Grand Prix,Fernando Alonso,ALO,Ferrari,1,1:46.541,1:45.809,1:45.390,1,25.0,Finished,0,True
+2010,16,Japanese Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:32.035,1:31.184,1:30.785,1,25.0,Finished,0,True
+2010,17,Korean Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:37.123,1:36.074,1:35.585,17,0.0,Engine,-16,False
+2010,18,Brazilian Grand Prix,Nico Hülkenberg,HUL,Williams,1,1:20.050,1:19.144,1:14.470,8,4.0,+1 Lap,-7,False
+2010,19,Abu Dhabi Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:40.318,1:39.874,1:39.394,1,25.0,Finished,0,True
+2011,1,Australian Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:25.296,1:24.090,1:23.529,1,25.0,Finished,0,True
+2011,2,Malaysian Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:37.468,1:35.934,1:34.870,1,25.0,Finished,0,True
+2011,3,Chinese Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:35.674,1:34.776,1:33.706,2,18.0,Finished,-1,False
+2011,4,Turkish Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:27.039,1:25.610,1:25.049,1,25.0,Finished,0,True
+2011,5,Spanish Grand Prix,Mark Webber,WEB,Red Bull,1,1:23.619,1:21.773,1:20.981,4,12.0,Finished,-3,False
+2011,6,Monaco Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:15.606,1:14.277,1:13.556,1,25.0,Finished,0,True
+2011,7,Canadian Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:14.011,1:13.486,1:13.014,2,18.0,Finished,-1,False
+2011,8,European Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:39.116,1:37.305,1:36.975,1,25.0,Finished,0,True
+2011,9,British Grand Prix,Mark Webber,WEB,Red Bull,1,1:32.670,1:31.673,1:30.399,3,15.0,Finished,-2,False
+2011,10,German Grand Prix,Mark Webber,WEB,Red Bull,1,1:33.096,1:31.311,1:30.079,3,15.0,Finished,-2,False
+2011,11,Hungarian Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:21.740,1:21.095,1:19.815,2,18.0,Finished,-1,False
+2011,12,Belgian Grand Prix,Sebastian Vettel,VET,Red Bull,1,2:03.029,2:03.317,1:48.298,1,25.0,Finished,0,True
+2011,13,Italian Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:24.002,1:22.914,1:22.275,1,25.0,Finished,0,True
+2011,14,Singapore Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:46.397,1:44.931,1:44.381,1,25.0,Finished,0,True
+2011,15,Japanese Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:33.051,1:31.424,1:30.466,3,15.0,Finished,-2,False
+2011,16,Korean Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:37.525,1:36.526,1:35.820,2,18.0,Finished,-1,False
+2011,17,Indian Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:26.218,1:24.657,1:24.178,1,25.0,Finished,0,True
+2011,18,Abu Dhabi Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:40.478,1:38.516,1:38.481,24,0.0,Puncture,-23,False
+2011,19,Brazilian Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:13.664,1:12.446,1:11.918,2,18.0,Finished,-1,False
+2012,1,Australian Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:26.800,1:25.626,1:24.922,3,15.0,Finished,-2,False
+2012,2,Malaysian Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:37.813,1:37.106,1:36.219,3,15.0,Finished,-2,False
+2012,3,Chinese Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:36.875,1:35.725,1:35.121,1,25.0,Finished,0,True
+2012,4,Bahrain Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:34.308,1:33.527,1:32.422,1,25.0,Finished,0,True
+2012,5,Spanish Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:22.583,1:22.465,1:21.707,8,4.0,Finished,-7,False
+2012,6,Monaco Grand Prix,Michael Schumacher,MSC,Mercedes,1,1:15.873,1:15.062,1:14.301,19,0.0,Fuel pressure,-18,False
+2012,7,Canadian Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:14.661,1:14.187,1:13.784,4,12.0,Finished,-3,False
+2012,8,European Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:39.626,1:38.530,1:38.086,21,0.0,Gearbox,-20,False
+2012,9,British Grand Prix,Fernando Alonso,ALO,Ferrari,1,1:46.515,1:56.921,1:51.746,2,18.0,Finished,-1,False
+2012,10,German Grand Prix,Fernando Alonso,ALO,Ferrari,1,1:16.073,1:38.521,1:40.621,1,25.0,Finished,0,True
+2012,11,Hungarian Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:21.794,1:21.060,1:20.953,1,25.0,Finished,0,True
+2012,12,Belgian Grand Prix,Jenson Button,BUT,McLaren,1,1:49.250,1:47.654,1:47.573,1,25.0,Finished,0,True
+2012,13,Italian Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:24.211,1:24.394,1:24.010,1,25.0,Finished,0,True
+2012,14,Singapore Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:48.285,1:46.665,1:46.362,24,0.0,Gearbox,-23,False
+2012,15,Japanese Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:32.608,1:31.501,1:30.839,1,25.0,Finished,0,True
+2012,16,Korean Grand Prix,Mark Webber,WEB,Red Bull,1,1:38.397,1:38.220,1:37.242,2,18.0,Finished,-1,False
+2012,17,Indian Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:26.387,1:25.435,1:25.283,1,25.0,Finished,0,True
+2012,18,Abu Dhabi Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:41.497,1:40.901,1:40.630,21,0.0,Electrical,-20,False
+2012,19,United States Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:36.558,1:35.796,1:35.657,2,18.0,Finished,-1,False
+2012,20,Brazilian Grand Prix,Lewis Hamilton,HAM,McLaren,1,1:15.075,1:13.398,1:12.458,20,0.0,Collision,-19,False
+2013,1,Australian Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:44.657,1:36.745,1:27.407,3,15.0,Finished,-2,False
+2013,2,Malaysian Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:37.899,1:37.245,1:49.674,1,25.0,Finished,0,True
+2013,3,Chinese Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:35.793,1:35.078,1:34.484,3,15.0,Finished,-2,False
+2013,4,Bahrain Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:33.364,1:32.867,1:32.330,9,2.0,Finished,-8,False
+2013,5,Spanish Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:21.913,1:21.776,1:20.718,6,8.0,Finished,-5,False
+2013,6,Monaco Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:24.620,1:16.135,1:13.876,1,25.0,Finished,0,True
+2013,7,Canadian Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:22.318,1:28.166,1:25.425,1,25.0,Finished,0,True
+2013,8,British Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:30.995,1:31.224,1:29.607,4,12.0,Finished,-3,False
+2013,9,German Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:31.131,1:30.152,1:29.398,5,10.0,Finished,-4,False
+2013,10,Hungarian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:20.363,1:19.862,1:19.388,1,25.0,Finished,0,True
+2013,11,Belgian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,2:00.368,1:49.067,2:01.012,3,15.0,Finished,-2,False
+2013,12,Italian Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:24.319,1:23.977,1:23.755,1,25.0,Finished,0,True
+2013,13,Singapore Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:45.376,1:42.905,1:42.841,1,25.0,Finished,0,True
+2013,14,Korean Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:38.683,1:37.569,1:37.202,1,25.0,Finished,0,True
+2013,15,Japanese Grand Prix,Mark Webber,WEB,Red Bull,1,1:32.271,1:31.513,1:30.915,2,18.0,Finished,-1,False
+2013,16,Indian Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:25.943,1:24.568,1:24.119,1,25.0,Finished,0,True
+2013,17,Abu Dhabi Grand Prix,Mark Webber,WEB,Red Bull,1,1:41.568,1:40.575,1:39.957,2,18.0,Finished,-1,False
+2013,18,United States Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:38.516,1:37.065,1:36.338,1,25.0,Finished,0,True
+2013,19,Brazilian Grand Prix,Sebastian Vettel,VET,Red Bull,1,1:25.381,1:26.420,1:26.479,1,25.0,Finished,0,True
+2014,1,Australian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:31.699,1:42.890,1:44.231,19,0.0,Engine,-18,False
+2014,2,Malaysian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:57.202,1:59.041,1:59.431,1,25.0,Finished,0,True
+2014,3,Bahrain Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:35.439,1:33.708,1:33.185,2,18.0,Finished,-1,False
+2014,4,Chinese Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:55.516,1:54.029,1:53.860,1,25.0,Finished,0,True
+2014,5,Spanish Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:27.238,1:26.210,1:25.232,1,25.0,Finished,0,True
+2014,6,Monaco Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:17.678,1:16.465,1:15.989,1,25.0,Finished,0,True
+2014,7,Canadian Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:16.471,1:15.289,1:14.874,2,18.0,Finished,-1,False
+2014,8,Austrian Grand Prix,Felipe Massa,MAS,Williams,1,1:10.292,1:09.239,1:08.759,4,12.0,Finished,-3,False
+2014,9,British Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:40.380,1:35.179,1:35.766,18,0.0,Gearbox,-17,False
+2014,10,German Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:17.631,1:17.109,1:16.540,1,25.0,Finished,0,True
+2014,11,Hungarian Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:25.227,1:23.310,1:22.715,4,12.0,Finished,-3,False
+2014,12,Belgian Grand Prix,Nico Rosberg,ROS,Mercedes,1,2:07.130,2:06.723,2:05.591,2,18.0,Finished,-1,False
+2014,13,Italian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:25.363,1:24.560,1:24.109,1,25.0,Finished,0,True
+2014,14,Singapore Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:46.921,1:46.287,1:45.681,1,25.0,Finished,0,True
+2014,15,Japanese Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:33.671,1:32.950,1:32.506,2,18.0,Finished,-1,False
+2014,16,Russian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:38.759,1:38.338,1:38.513,1,25.0,Finished,0,True
+2014,17,United States Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:38.303,1:36.290,1:36.067,2,18.0,Finished,-1,False
+2014,18,Brazilian Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:10.347,1:10.303,1:10.023,1,25.0,Finished,0,True
+2014,19,Abu Dhabi Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:41.308,1:41.459,1:40.480,14,0.0,+1 Lap,-13,False
+2015,1,Australian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:28.586,1:26.894,1:26.327,1,25.0,Finished,0,True
+2015,2,Malaysian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:39.269,1:41.517,1:49.834,2,18.0,Finished,-1,False
+2015,3,Chinese Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:38.285,1:36.423,1:35.782,1,25.0,Finished,0,True
+2015,4,Bahrain Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:33.928,1:32.669,1:32.571,1,25.0,Finished,0,True
+2015,5,Spanish Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:26.490,1:25.166,1:24.681,1,25.0,Finished,0,True
+2015,6,Monaco Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:16.588,1:15.864,1:15.098,3,15.0,Finished,-2,False
+2015,7,Canadian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:15.895,1:14.661,1:14.393,1,25.0,Finished,0,True
+2015,8,Austrian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:12.218,1:09.062,1:08.455,2,18.0,Finished,-1,False
+2015,9,British Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:33.796,1:33.068,1:32.248,1,25.0,Finished,0,True
+2015,10,Hungarian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:22.890,1:22.285,1:22.020,6,8.0,Finished,-5,False
+2015,11,Belgian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:48.908,1:48.024,1:47.197,1,25.0,Finished,0,True
+2015,12,Italian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:24.251,1:23.383,1:23.397,1,25.0,Finished,0,True
+2015,13,Singapore Grand Prix,Sebastian Vettel,VET,Ferrari,1,1:46.017,1:44.743,1:43.885,1,25.0,Finished,0,True
+2015,14,Japanese Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:33.015,1:32.632,1:32.584,2,18.0,Finished,-1,False
+2015,15,Russian Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:38.343,1:37.500,1:37.113,18,0.0,Throttle,-17,False
+2015,16,United States Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:56.671,1:56.824,\N,2,18.0,Finished,-1,False
+2015,17,Mexican Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:20.436,1:20.053,1:19.480,1,25.0,Finished,0,True
+2015,18,Brazilian Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:11.746,1:12.213,1:11.282,1,25.0,Finished,0,True
+2015,19,Abu Dhabi Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:41.111,1:40.979,1:40.237,1,25.0,Finished,0,True
+2016,1,Australian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:25.351,1:24.605,1:23.837,2,18.0,Finished,-1,False
+2016,2,Bahrain Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:31.391,1:30.039,1:29.493,3,15.0,Finished,-2,False
+2016,3,Chinese Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:37.669,1:36.240,1:35.402,1,25.0,Finished,0,True
+2016,4,Russian Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:36.119,1:35.337,1:35.417,1,25.0,Finished,0,True
+2016,5,Spanish Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:23.214,1:22.159,1:22.000,21,0.0,Collision,-20,False
+2016,6,Monaco Grand Prix,Daniel Ricciardo,RIC,Red Bull,1,1:14.912,1:14.357,1:13.622,2,18.0,Finished,-1,False
+2016,7,Canadian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:14.121,1:13.076,1:12.812,1,25.0,Finished,0,True
+2016,8,European Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:43.685,1:42.520,1:42.758,1,25.0,Finished,0,True
+2016,9,Austrian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:06.947,1:06.228,1:07.922,1,25.0,Finished,0,True
+2016,10,British Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:30.739,1:29.243,1:29.287,1,25.0,Finished,0,True
+2016,11,Hungarian Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:33.302,1:22.806,1:19.965,2,18.0,Finished,-1,False
+2016,12,German Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:15.485,1:14.839,1:14.363,4,12.0,Finished,-3,False
+2016,13,Belgian Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:48.019,1:46.999,1:46.744,1,25.0,Finished,0,True
+2016,14,Italian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:21.854,1:21.498,1:21.135,2,18.0,Finished,-1,False
+2016,15,Singapore Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:45.316,1:43.020,1:42.584,1,25.0,Finished,0,True
+2016,16,Malaysian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:34.444,1:33.046,1:32.850,18,0.0,Engine,-17,False
+2016,17,Japanese Grand Prix,Nico Rosberg,ROS,Mercedes,1,1:31.858,1:30.714,1:30.647,1,25.0,Finished,0,True
+2016,18,United States Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:36.296,1:36.450,1:34.999,1,25.0,Finished,0,True
+2016,19,Mexican Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:19.447,1:19.137,1:18.704,1,25.0,Finished,0,True
+2016,20,Brazilian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:11.511,1:11.238,1:10.736,1,25.0,Finished,0,True
+2016,21,Abu Dhabi Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:39.487,1:39.382,1:38.755,1,25.0,Finished,0,True
+2017,1,Australian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:24.191,1:23.251,1:22.188,2,18.0,Finished,-1,False
+2017,2,Chinese Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:33.333,1:32.406,1:31.678,1,25.0,Finished,0,True
+2017,3,Bahrain Grand Prix,Valtteri Bottas,BOT,Mercedes,1,1:31.041,1:29.555,1:28.769,3,15.0,Finished,-2,False
+2017,4,Russian Grand Prix,Sebastian Vettel,VET,Ferrari,1,1:34.493,1:34.038,1:33.194,2,18.0,Finished,-1,False
+2017,5,Spanish Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:20.511,1:20.210,1:19.149,1,25.0,Finished,0,True
+2017,6,Monaco Grand Prix,Kimi Räikkönen,RAI,Ferrari,1,1:13.117,1:12.231,1:12.178,2,18.0,Finished,-1,False
+2017,7,Canadian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:12.692,1:12.496,1:11.459,1,25.0,Finished,0,True
+2017,8,Azerbaijan Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:41.983,1:41.275,1:40.593,5,10.0,Finished,-4,False
+2017,9,Austrian Grand Prix,Valtteri Bottas,BOT,Mercedes,1,1:05.760,1:04.316,1:04.251,1,25.0,Finished,0,True
+2017,10,British Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:39.069,1:27.893,1:26.600,1,25.0,Finished,0,True
+2017,11,Hungarian Grand Prix,Sebastian Vettel,VET,Ferrari,1,1:17.244,1:16.802,1:16.276,1,25.0,Finished,0,True
+2017,12,Belgian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:44.184,1:42.927,1:42.553,1,25.0,Finished,0,True
+2017,13,Italian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:36.009,1:34.660,1:35.554,1,25.0,Finished,0,True
+2017,14,Singapore Grand Prix,Sebastian Vettel,VET,Ferrari,1,1:43.336,1:40.529,1:39.491,18,0.0,Accident,-17,False
+2017,15,Malaysian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:31.605,1:30.977,1:30.076,2,18.0,Finished,-1,False
+2017,16,Japanese Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:29.047,1:27.819,1:27.319,1,25.0,Finished,0,True
+2017,17,United States Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:34.822,1:33.437,1:33.108,1,25.0,Finished,0,True
+2017,18,Mexican Grand Prix,Sebastian Vettel,VET,Ferrari,1,1:17.665,1:16.870,1:16.488,4,12.0,Finished,-3,False
+2017,19,Brazilian Grand Prix,Valtteri Bottas,BOT,Mercedes,1,1:09.452,1:08.638,1:08.322,2,18.0,Finished,-1,False
+2017,20,Abu Dhabi Grand Prix,Valtteri Bottas,BOT,Mercedes,1,1:37.356,1:36.822,1:36.231,1,25.0,Finished,0,True
+2018,1,Australian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:22.824,1:22.051,1:21.164,2,18.0,Finished,-1,False
+2018,2,Bahrain Grand Prix,Sebastian Vettel,VET,Ferrari,1,1:29.060,1:28.341,1:27.958,1,25.0,Finished,0,True
+2018,3,Chinese Grand Prix,Sebastian Vettel,VET,Ferrari,1,1:32.171,1:32.385,1:31.095,8,4.0,Finished,-7,False
+2018,4,Azerbaijan Grand Prix,Sebastian Vettel,VET,Ferrari,1,1:42.762,1:43.015,1:41.498,4,12.0,Finished,-3,False
+2018,5,Spanish Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:17.633,1:17.166,1:16.173,1,25.0,Finished,0,True
+2018,6,Monaco Grand Prix,Daniel Ricciardo,RIC,Red Bull,1,1:12.013,1:11.278,1:10.810,1,25.0,Finished,0,True
+2018,7,Canadian Grand Prix,Sebastian Vettel,VET,Ferrari,1,1:11.710,1:11.524,1:10.764,1,25.0,Finished,0,True
+2018,8,French Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:31.271,1:30.645,1:30.029,1,25.0,Finished,0,True
+2018,9,Austrian Grand Prix,Valtteri Bottas,BOT,Mercedes,1,1:04.175,1:03.756,1:03.130,19,0.0,Hydraulics,-18,False
+2018,10,British Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:26.818,1:26.256,1:25.892,2,18.0,Finished,-1,False
+2018,11,German Grand Prix,Sebastian Vettel,VET,Ferrari,1,1:12.538,1:12.505,1:11.212,18,0.0,Accident,-17,False
+2018,12,Hungarian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:17.419,1:31.242,1:35.658,1,25.0,Finished,0,True
+2018,13,Belgian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:42.977,1:41.553,1:58.179,2,18.0,Finished,-1,False
+2018,14,Italian Grand Prix,Kimi Räikkönen,RAI,Ferrari,1,1:20.722,1:19.846,1:19.119,2,18.0,Finished,-1,False
+2018,15,Singapore Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:39.403,1:37.344,1:36.015,1,25.0,Finished,0,True
+2018,16,Russian Grand Prix,Valtteri Bottas,BOT,Mercedes,1,1:32.964,1:32.744,1:31.387,2,18.0,Finished,-1,False
+2018,17,Japanese Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:28.702,1:28.017,1:27.760,1,25.0,Finished,0,True
+2018,18,United States Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:34.130,1:33.480,1:32.237,3,15.0,Finished,-2,False
+2018,19,Mexican Grand Prix,Daniel Ricciardo,RIC,Red Bull,1,1:15.866,1:15.845,1:14.759,17,0.0,Engine,-16,False
+2018,20,Brazilian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:08.464,1:07.795,1:07.281,1,25.0,Finished,0,True
+2018,21,Abu Dhabi Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:36.828,1:35.693,1:34.794,1,25.0,Finished,0,True
+2019,1,Australian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:22.043,1:21.014,1:20.486,2,18.0,Finished,-1,False
+2019,2,Bahrain Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:28.495,1:28.046,1:27.866,3,16.0,Finished,-2,False
+2019,3,Chinese Grand Prix,Valtteri Bottas,BOT,Mercedes,1,1:32.658,1:31.728,1:31.547,2,18.0,Finished,-1,False
+2019,4,Azerbaijan Grand Prix,Valtteri Bottas,BOT,Mercedes,1,1:42.026,1:41.500,1:40.495,1,25.0,Finished,0,True
+2019,5,Spanish Grand Prix,Valtteri Bottas,BOT,Mercedes,1,1:16.979,1:15.924,1:15.406,2,18.0,Finished,-1,False
+2019,6,Monaco Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:11.542,1:10.835,1:10.166,1,25.0,Finished,0,True
+2019,7,Canadian Grand Prix,Sebastian Vettel,VET,Ferrari,1,1:11.200,1:11.142,1:10.240,2,18.0,Finished,-1,False
+2019,8,French Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:30.609,1:29.520,1:28.319,1,25.0,Finished,0,True
+2019,9,Austrian Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:04.138,1:03.378,1:03.003,2,18.0,Finished,-1,False
+2019,10,British Grand Prix,Valtteri Bottas,BOT,Mercedes,1,1:25.750,1:25.672,1:25.093,2,18.0,Finished,-1,False
+2019,11,German Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:12.852,1:12.149,1:11.767,9,2.0,Finished,-8,False
+2019,12,Hungarian Grand Prix,Max Verstappen,VER,Red Bull,1,1:15.817,1:15.573,1:14.572,2,19.0,Finished,-1,False
+2019,13,Belgian Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:43.587,1:42.938,1:42.519,1,25.0,Finished,0,True
+2019,14,Italian Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:20.126,1:19.553,1:19.307,1,25.0,Finished,0,True
+2019,15,Singapore Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:38.014,1:36.650,1:36.217,2,18.0,Finished,-1,False
+2019,16,Russian Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:33.613,1:32.434,1:31.628,3,15.0,Finished,-2,False
+2019,17,Japanese Grand Prix,Sebastian Vettel,VET,Ferrari,1,1:28.988,1:28.174,1:27.064,2,18.0,Finished,-1,False
+2019,18,Mexican Grand Prix,Max Verstappen,VER,Red Bull,1,1:15.949,1:16.136,1:14.758,6,8.0,Finished,-5,False
+2019,19,United States Grand Prix,Valtteri Bottas,BOT,Mercedes,1,1:33.750,1:33.160,1:32.029,1,25.0,Finished,0,True
+2019,20,Brazilian Grand Prix,Max Verstappen,VER,Red Bull,1,1:08.242,1:07.503,1:07.508,1,25.0,Finished,0,True
+2019,21,Abu Dhabi Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:35.851,1:35.634,1:34.779,1,26.0,Finished,0,True
+2020,1,Austrian Grand Prix,Valtteri Bottas,BOT,Mercedes,1,1:04.111,1:03.015,1:02.939,1,25.0,Finished,0,True
+2020,2,Styrian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:18.188,1:17.825,1:19.273,1,25.0,Finished,0,True
+2020,3,Hungarian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:14.907,1:14.261,1:13.447,1,26.0,Finished,0,True
+2020,4,British Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:25.900,1:25.347,1:24.303,1,25.0,Finished,0,True
+2020,5,70th Anniversary Grand Prix,Valtteri Bottas,BOT,Mercedes,1,1:26.738,1:25.785,1:25.154,3,15.0,Finished,-2,False
+2020,6,Spanish Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:16.872,1:16.013,1:15.584,1,25.0,Finished,0,True
+2020,7,Belgian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:42.323,1:42.014,1:41.252,1,25.0,Finished,0,True
+2020,8,Italian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:19.514,1:19.092,1:18.887,7,7.0,Finished,-6,False
+2020,9,Tuscan Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:15.778,1:15.309,1:15.144,1,26.0,Finished,0,True
+2020,10,Russian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:32.983,1:32.835,1:31.304,3,15.0,Finished,-2,False
+2020,11,Eifel Grand Prix,Valtteri Bottas,BOT,Mercedes,1,1:26.573,1:25.971,1:25.269,19,0.0,Power Unit,-18,False
+2020,12,Portuguese Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:16.828,1:16.824,1:16.652,1,26.0,Finished,0,True
+2020,13,Emilia Romagna Grand Prix,Valtteri Bottas,BOT,Mercedes,1,1:14.221,1:14.585,1:13.609,2,18.0,Finished,-1,False
+2020,14,Turkish Grand Prix,Lance Stroll,STR,Racing Point,1,2:07.467,1:53.372,1:47.765,9,2.0,Finished,-8,False
+2020,15,Bahrain Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:28.343,1:27.586,1:27.264,1,25.0,Finished,0,True
+2020,16,Sakhir Grand Prix,Valtteri Bottas,BOT,Mercedes,1,0:53.904,0:53.803,0:53.377,8,4.0,Finished,-7,False
+2020,17,Abu Dhabi Grand Prix,Max Verstappen,VER,Red Bull,1,1:35.993,1:35.641,1:35.246,1,25.0,Finished,0,True
+2021,1,Bahrain Grand Prix,Max Verstappen,VER,Red Bull,1,1:30.499,1:30.318,1:28.997,2,18.0,Finished,-1,False
+2021,2,Emilia Romagna Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:14.823,1:14.817,1:14.411,2,19.0,Finished,-1,False
+2021,3,Portuguese Grand Prix,Valtteri Bottas,BOT,Mercedes,1,1:18.722,1:18.458,1:18.348,3,16.0,Finished,-2,False
+2021,4,Spanish Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:18.245,1:17.166,1:16.741,1,25.0,Finished,0,True
+2021,5,Monaco Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:11.113,1:10.597,1:10.346,20,0.0,Driveshaft,-19,False
+2021,6,Azerbaijan Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:42.241,1:41.659,1:41.218,4,12.0,Finished,-3,False
+2021,7,French Grand Prix,Max Verstappen,VER,Red Bull,1,1:31.001,1:31.080,1:29.990,1,26.0,Finished,0,True
+2021,8,Styrian Grand Prix,Max Verstappen,VER,Red Bull,1,1:04.489,1:04.433,1:03.841,1,25.0,Finished,0,True
+2021,9,Austrian Grand Prix,Max Verstappen,VER,Red Bull,1,1:04.249,1:03.927,1:03.720,1,26.0,Finished,0,True
+2021,10,British Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:26.786,1:26.023,1:26.134,1,25.0,Finished,0,True
+2021,11,Hungarian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:16.424,1:16.553,1:15.419,2,18.0,Finished,-1,False
+2021,12,Belgian Grand Prix,Max Verstappen,VER,Red Bull,1,1:58.717,1:56.559,1:59.765,1,12.5,Finished,0,True
+2021,13,Dutch Grand Prix,Max Verstappen,VER,Red Bull,1,1:10.036,1:09.071,1:08.885,1,25.0,Finished,0,True
+2021,14,Italian Grand Prix,Valtteri Bottas,BOT,Mercedes,1,1:20.685,1:20.032,1:19.555,3,15.0,Finished,-2,False
+2021,15,Russian Grand Prix,Lando Norris,NOR,McLaren,1,1:47.238,1:45.827,1:41.993,7,7.0,Finished,-6,False
+2021,16,Turkish Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:24.585,1:23.082,1:22.868,5,10.0,Finished,-4,False
+2021,17,United States Grand Prix,Max Verstappen,VER,Red Bull,1,1:34.352,1:33.464,1:32.910,1,25.0,Finished,0,True
+2021,18,Mexico City Grand Prix,Valtteri Bottas,BOT,Mercedes,1,1:16.727,1:16.864,1:15.875,15,0.0,+2 Laps,-14,False
+2021,19,São Paulo Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:08.733,1:08.068,1:07.934,1,25.0,Finished,0,True
+2021,20,Qatar Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:21.901,1:21.682,1:20.827,1,25.0,Finished,0,True
+2021,21,Saudi Arabian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:28.466,1:27.712,1:27.511,1,26.0,Finished,0,True
+2021,22,Abu Dhabi Grand Prix,Max Verstappen,VER,Red Bull,1,1:23.322,1:22.800,1:22.109,1,26.0,Finished,0,True
+2022,1,Bahrain Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:31.471,1:30.932,1:30.558,1,26.0,Finished,0,True
+2022,2,Saudi Arabian Grand Prix,Sergio Pérez,PER,Red Bull,1,1:29.705,1:28.924,1:28.200,4,12.0,Finished,-3,False
+2022,3,Australian Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:18.881,1:18.606,1:17.868,1,26.0,Finished,0,True
+2022,4,Emilia Romagna Grand Prix,Max Verstappen,VER,Red Bull,1,1:19.295,1:18.793,1:27.999,1,26.0,Finished,0,True
+2022,5,Miami Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:29.474,1:29.130,1:28.796,2,18.0,Finished,-1,False
+2022,6,Spanish Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:19.861,1:19.969,1:18.750,20,0.0,Turbo,-19,False
+2022,7,Monaco Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:12.569,1:11.864,1:11.376,4,12.0,Finished,-3,False
+2022,8,Azerbaijan Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:42.865,1:42.046,1:41.359,19,0.0,Power Unit,-18,False
+2022,9,Canadian Grand Prix,Max Verstappen,VER,Red Bull,1,1:32.219,1:23.746,1:21.299,1,25.0,Finished,0,True
+2022,10,British Grand Prix,Carlos Sainz,SAI,Ferrari,1,1:40.190,1:41.602,1:40.983,1,25.0,Finished,0,True
+2022,11,Austrian Grand Prix,Max Verstappen,VER,Red Bull,1,1:05.852,1:05.374,1:04.984,2,19.0,Finished,-1,False
+2022,12,French Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:31.727,1:31.216,1:30.872,19,0.0,Accident,-18,False
+2022,13,Hungarian Grand Prix,George Russell,RUS,Mercedes,1,1:18.407,1:18.154,1:17.377,3,15.0,Finished,-2,False
+2022,14,Belgian Grand Prix,Max Verstappen,VER,Red Bull,1,1:44.581,1:44.723,1:43.665,1,26.0,Finished,0,True
+2022,15,Dutch Grand Prix,Max Verstappen,VER,Red Bull,1,1:11.317,1:10.927,1:10.342,1,26.0,Finished,0,True
+2022,16,Italian Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:21.280,1:21.208,1:20.161,2,18.0,Finished,-1,False
+2022,17,Singapore Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:54.129,1:52.343,1:49.412,2,18.0,Finished,-1,False
+2022,18,Japanese Grand Prix,Max Verstappen,VER,Red Bull,1,1:30.224,1:30.346,1:29.304,1,25.0,Finished,0,True
+2022,19,United States Grand Prix,Carlos Sainz,SAI,Ferrari,1,1:35.297,1:35.590,1:34.356,20,0.0,Collision damage,-19,False
+2022,20,Mexico City Grand Prix,Max Verstappen,VER,Red Bull,1,1:19.222,1:18.566,1:17.775,1,25.0,Finished,0,True
+2022,21,São Paulo Grand Prix,Kevin Magnussen,MAG,Haas F1 Team,1,1:13.954,1:11.410,1:11.674,19,0.0,Collision,-18,False
+2022,22,Abu Dhabi Grand Prix,Max Verstappen,VER,Red Bull,1,1:24.754,1:24.622,1:23.824,1,25.0,Finished,0,True
+2023,1,Bahrain Grand Prix,Max Verstappen,VER,Red Bull,1,1:31.295,1:30.503,1:29.708,1,25.0,Finished,0,True
+2023,2,Saudi Arabian Grand Prix,Sergio Pérez,PER,Red Bull,1,1:29.244,1:28.635,1:28.265,1,25.0,Finished,0,True
+2023,3,Australian Grand Prix,Max Verstappen,VER,Red Bull,1,1:17.384,1:17.056,1:16.732,1,25.0,Finished,0,True
+2023,4,Azerbaijan Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:41.269,1:41.037,1:40.203,3,15.0,Finished,-2,False
+2023,5,Miami Grand Prix,Sergio Pérez,PER,Red Bull,1,1:27.713,1:27.328,1:26.841,2,18.0,Finished,-1,False
+2023,6,Monaco Grand Prix,Max Verstappen,VER,Red Bull,1,1:12.386,1:11.908,1:11.365,1,25.0,Finished,0,True
+2023,7,Spanish Grand Prix,Max Verstappen,VER,Red Bull,1,1:13.615,1:12.760,1:12.272,1,26.0,Finished,0,True
+2023,8,Canadian Grand Prix,Max Verstappen,VER,Red Bull,1,1:20.851,1:19.092,1:25.858,1,25.0,Finished,0,True
+2023,9,Austrian Grand Prix,Max Verstappen,VER,Red Bull,1,1:05.116,1:04.951,1:04.391,1,26.0,Finished,0,True
+2023,10,British Grand Prix,Max Verstappen,VER,Red Bull,1,1:29.428,1:27.702,1:26.720,1,26.0,Finished,0,True
+2023,11,Hungarian Grand Prix,Lewis Hamilton,HAM,Mercedes,1,1:18.577,1:17.427,1:16.609,4,12.0,Finished,-3,False
+2023,12,Belgian Grand Prix,Max Verstappen,VER,Red Bull,1,1:58.515,1:52.784,1:46.168,1,25.0,Finished,0,True
+2023,13,Dutch Grand Prix,Max Verstappen,VER,Red Bull,1,1:20.965,1:18.856,1:10.567,1,25.0,Finished,0,True
+2023,14,Italian Grand Prix,Carlos Sainz,SAI,Ferrari,1,1:21.965,1:20.991,1:20.294,3,15.0,Finished,-2,False
+2023,15,Singapore Grand Prix,Carlos Sainz,SAI,Ferrari,1,1:32.339,1:31.439,1:30.984,1,25.0,Finished,0,True
+2023,16,Japanese Grand Prix,Max Verstappen,VER,Red Bull,1,1:29.878,1:29.964,1:28.877,1,26.0,Finished,0,True
+2023,17,Qatar Grand Prix,Max Verstappen,VER,Red Bull,1,1:25.007,1:24.483,1:23.778,1,26.0,Finished,0,True
+2023,18,United States Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:36.061,1:35.004,1:34.723,20,0.0,Disqualified,-19,False
+2023,19,Mexico City Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:18.401,1:17.901,1:17.166,3,15.0,Finished,-2,False
+2023,20,São Paulo Grand Prix,Max Verstappen,VER,Red Bull,1,1:10.436,1:10.162,1:10.727,1,25.0,Finished,0,True
+2023,21,Las Vegas Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:33.617,1:32.775,1:32.726,2,18.0,Finished,-1,False
+2023,22,Abu Dhabi Grand Prix,Max Verstappen,VER,Red Bull,1,1:24.160,1:23.740,1:23.445,1,26.0,Finished,0,True
+2024,1,Bahrain Grand Prix,Max Verstappen,VER,Red Bull,1,1:30.031,1:29.374,1:29.179,1,26.0,Finished,0,True
+2024,2,Saudi Arabian Grand Prix,Max Verstappen,VER,Red Bull,1,1:28.171,1:28.033,1:27.472,1,25.0,Finished,0,True
+2024,3,Australian Grand Prix,Max Verstappen,VER,Red Bull,1,1:16.819,1:16.387,1:15.915,19,0.0,Brakes,-18,False
+2024,4,Japanese Grand Prix,Max Verstappen,VER,Red Bull,1,1:28.866,1:28.740,1:28.197,1,26.0,Finished,0,True
+2024,5,Chinese Grand Prix,Max Verstappen,VER,Red Bull,1,1:34.742,1:33.794,1:33.660,1,25.0,Finished,0,True
+2024,6,Miami Grand Prix,Max Verstappen,VER,Red Bull,1,1:27.689,1:27.566,1:27.241,2,18.0,Finished,-1,False
+2024,7,Emilia Romagna Grand Prix,Max Verstappen,VER,Red Bull,1,1:15.762,1:15.176,1:14.746,1,25.0,Finished,0,True
+2024,8,Monaco Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:11.584,1:10.825,1:10.270,1,25.0,Finished,0,True
+2024,9,Canadian Grand Prix,George Russell,RUS,Mercedes,1,1:13.013,1:11.742,1:12.000,3,15.0,Finished,-2,False
+2024,10,Spanish Grand Prix,Lando Norris,NOR,McLaren,1,1:12.386,1:11.872,1:11.383,2,19.0,Finished,-1,False
+2024,11,Austrian Grand Prix,Max Verstappen,VER,Red Bull,1,1:05.336,1:04.469,1:04.314,5,10.0,Finished,-4,False
+2024,12,British Grand Prix,George Russell,RUS,Mercedes,1,1:30.106,1:26.723,1:25.819,19,0.0,Water pressure,-18,False
+2024,13,Hungarian Grand Prix,Lando Norris,NOR,McLaren,1,1:17.755,1:15.540,1:15.227,2,18.0,Finished,-1,False
+2024,14,Belgian Grand Prix,Max Verstappen,VER,Red Bull,1,1:54.938,1:53.837,1:53.159,4,12.0,Finished,-3,False
+2024,15,Dutch Grand Prix,Lando Norris,NOR,McLaren,1,1:11.377,1:10.496,1:09.673,1,26.0,Finished,0,True
+2024,16,Italian Grand Prix,Lando Norris,NOR,McLaren,1,1:19.911,1:19.727,1:19.327,3,16.0,Finished,-2,False
+2024,17,Azerbaijan Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:42.775,1:42.056,1:41.365,2,18.0,Finished,-1,False
+2024,18,Singapore Grand Prix,Lando Norris,NOR,McLaren,1,1:30.002,1:30.007,1:29.525,1,25.0,Finished,0,True
+2024,19,United States Grand Prix,Lando Norris,NOR,McLaren,1,1:33.616,1:32.851,1:32.330,4,12.0,Finished,-3,False
+2024,20,Mexico City Grand Prix,Carlos Sainz,SAI,Ferrari,1,1:16.778,1:16.515,1:15.946,1,25.0,Finished,0,True
+2024,21,São Paulo Grand Prix,Lando Norris,NOR,McLaren,1,1:30.944,1:24.844,1:23.405,6,8.0,Finished,-5,False
+2024,22,Las Vegas Grand Prix,George Russell,RUS,Mercedes,1,1:33.186,1:32.779,1:32.312,1,25.0,Finished,0,True
+2024,23,Qatar Grand Prix,Max Verstappen,VER,Red Bull,1,1:21.579,1:20.687,1:20.520,1,25.0,Finished,0,True
+2024,24,Abu Dhabi Grand Prix,Lando Norris,NOR,McLaren,1,1:23.682,1:23.098,1:22.595,1,25.0,Finished,0,True
+2025,1,Australian Grand Prix,Lando Norris,NOR,McLaren,1,1:15.912,1:15.415,1:15.096,1,25.0,Finished,0,True
+2025,2,Chinese Grand Prix,Oscar Piastri,PIA,McLaren,1,1:31.591,1:31.200,1:30.641,1,25.0,Finished,0,True
+2025,3,Japanese Grand Prix,Max Verstappen,VER,Red Bull,1,1:27.943,1:27.502,1:26.983,1,25.0,Finished,0,True
+2025,4,Bahrain Grand Prix,Oscar Piastri,PIA,McLaren,1,1:31.392,1:30.454,1:29.841,1,25.0,Finished,0,True
+2025,5,Saudi Arabian Grand Prix,Max Verstappen,VER,Red Bull,1,1:27.778,1:27.529,1:27.294,2,18.0,Finished,-1,False
+2025,6,Miami Grand Prix,Max Verstappen,VER,Red Bull,1,1:26.870,1:26.643,1:26.204,4,12.0,Finished,-3,False
+2025,7,Emilia Romagna Grand Prix,Oscar Piastri,PIA,McLaren,1,1:15.500,1:15.214,1:14.670,3,15.0,Finished,-2,False
+2025,8,Monaco Grand Prix,Lando Norris,NOR,McLaren,1,1:11.285,1:10.570,1:09.954,1,25.0,Finished,0,True
+2025,9,Spanish Grand Prix,Oscar Piastri,PIA,McLaren,1,1:12.551,1:11.998,1:11.546,1,25.0,Finished,0,True
+2025,10,Canadian Grand Prix,George Russell,RUS,Mercedes,1,1:12.075,1:11.570,1:10.899,1,25.0,Finished,0,True
+2025,11,Austrian Grand Prix,Lando Norris,NOR,McLaren,1,1:04.672,1:04.410,1:03.971,1,25.0,Finished,0,True
+2025,12,British Grand Prix,Max Verstappen,VER,Red Bull,1,1:25.886,1:25.316,1:24.892,5,10.0,Finished,-4,False
+2025,13,Belgian Grand Prix,Lando Norris,NOR,McLaren,1,1:41.010,1:40.715,1:40.562,2,18.0,Finished,-1,False
+2025,14,Hungarian Grand Prix,Charles Leclerc,LEC,Ferrari,1,1:15.582,1:15.455,1:15.372,4,12.0,Finished,-3,False
+2025,15,Dutch Grand Prix,Oscar Piastri,PIA,McLaren,1,1:09.338,1:08.964,1:08.662,1,25.0,Finished,0,True
+2025,16,Italian Grand Prix,Max Verstappen,VER,Red Bull,1,1:19.455,1:19.140,1:18.792,1,25.0,Finished,0,True
+2025,17,Azerbaijan Grand Prix,Max Verstappen,VER,Red Bull,1,1:41.331,1:41.255,1:41.117,1,25.0,Finished,0,True
+2025,18,Singapore Grand Prix,George Russell,RUS,Mercedes,1,1:29.928,1:29.562,1:29.158,1,25.0,Finished,0,True
+2025,19,United States Grand Prix,Max Verstappen,VER,Red Bull,1,1:33.207,1:32.701,1:32.510,1,25.0,Finished,0,True
+2025,20,Mexico City Grand Prix,Lando Norris,NOR,McLaren,1,1:16.899,1:16.252,1:15.586,1,25.0,Finished,0,True
+2025,21,São Paulo Grand Prix,Lando Norris,NOR,McLaren,1,1:09.656,1:09.616,1:09.511,1,25.0,Finished,0,True
+2025,22,Las Vegas Grand Prix,Lando Norris,NOR,McLaren,1,1:55.473,1:51.379,1:47.934,19,0.0,Disqualified,-18,False
+2025,23,Qatar Grand Prix,Oscar Piastri,PIA,McLaren,1,1:20.234,1:19.650,1:19.387,2,18.0,Finished,-1,False
+2025,24,Abu Dhabi Grand Prix,Max Verstappen,VER,Red Bull,1,1:22.877,1:22.752,1:22.207,1,25.0,Finished,0,True
+2026,1,Australian Grand Prix,George Russell,RUS,Mercedes,1,1:19.507,1:18.934,1:18.518,1,25.0,Finished,0,True
+2026,2,Chinese Grand Prix,Andrea Kimi Antonelli,ANT,Mercedes,1,1:33.305,1:32.443,1:32.064,1,25.0,Finished,0,True
+2026,3,Japanese Grand Prix,Andrea Kimi Antonelli,ANT,Mercedes,1,1:30.035,1:29.048,1:28.778,1,25.0,Finished,0,True
+2026,4,Miami Grand Prix,Andrea Kimi Antonelli,ANT,Mercedes,1,1:28.653,1:28.289,1:27.798,1,25.0,Finished,0,True
+2026,5,Canadian Grand Prix,George Russell,RUS,Mercedes,1,1:13.953,1:13.079,1:12.578,19,0.0,Engine,-18,False
+2026,6,Monaco Grand Prix,Andrea Kimi Antonelli,ANT,Mercedes,1,1:13.599,1:12.704,1:12.051,1,25.0,Finished,0,True
+2026,7,Barcelona-Catalunya Grand Prix,George Russell,RUS,Mercedes,1,1:15.717,1:15.228,1:14.679,2,18.0,Finished,-1,False

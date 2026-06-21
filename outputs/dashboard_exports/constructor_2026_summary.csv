@@ -1,0 +1,12 @@
+constructor_name,race_entries,total_points,wins,podiums,top_10_finishes,average_driver_finish_position
+Mercedes,14,228.0,6,9,11,4.785714285714286
+Ferrari,14,164.0,1,6,12,5.5
+McLaren,14,106.0,0,4,8,9.857142857142858
+Red Bull,14,83.0,0,1,9,10.071428571428571
+Alpine F1 Team,14,57.0,0,1,10,9.857142857142858
+RB F1 Team,14,35.0,0,0,8,11.285714285714286
+Haas F1 Team,14,20.0,0,0,5,12.571428571428571
+Williams,14,11.0,0,0,5,14.0
+Audi,14,2.0,0,0,1,14.142857142857142
+Aston Martin,14,1.0,0,0,1,17.5
+Cadillac,14,0.0,0,0,0,16.928571428571427

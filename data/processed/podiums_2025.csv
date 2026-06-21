@@ -1,0 +1,73 @@
+round,race_name,date,positionOrder,driver_name,constructor_name,grid,points
+1,Australian Grand Prix,2025-03-16,1,Lando Norris,McLaren,1,25.0
+1,Australian Grand Prix,2025-03-16,2,Max Verstappen,Red Bull,3,18.0
+1,Australian Grand Prix,2025-03-16,3,George Russell,Mercedes,4,15.0
+2,Chinese Grand Prix,2025-03-23,1,Oscar Piastri,McLaren,1,25.0
+2,Chinese Grand Prix,2025-03-23,2,Lando Norris,McLaren,3,18.0
+2,Chinese Grand Prix,2025-03-23,3,George Russell,Mercedes,2,15.0
+3,Japanese Grand Prix,2025-04-06,1,Max Verstappen,Red Bull,1,25.0
+3,Japanese Grand Prix,2025-04-06,2,Lando Norris,McLaren,2,18.0
+3,Japanese Grand Prix,2025-04-06,3,Oscar Piastri,McLaren,3,15.0
+4,Bahrain Grand Prix,2025-04-13,1,Oscar Piastri,McLaren,1,25.0
+4,Bahrain Grand Prix,2025-04-13,2,George Russell,Mercedes,3,18.0
+4,Bahrain Grand Prix,2025-04-13,3,Lando Norris,McLaren,6,15.0
+5,Saudi Arabian Grand Prix,2025-04-20,1,Oscar Piastri,McLaren,2,25.0
+5,Saudi Arabian Grand Prix,2025-04-20,2,Max Verstappen,Red Bull,1,18.0
+5,Saudi Arabian Grand Prix,2025-04-20,3,Charles Leclerc,Ferrari,4,15.0
+6,Miami Grand Prix,2025-05-04,1,Oscar Piastri,McLaren,4,25.0
+6,Miami Grand Prix,2025-05-04,2,Lando Norris,McLaren,2,18.0
+6,Miami Grand Prix,2025-05-04,3,George Russell,Mercedes,5,15.0
+7,Emilia Romagna Grand Prix,2025-05-18,1,Max Verstappen,Red Bull,2,25.0
+7,Emilia Romagna Grand Prix,2025-05-18,2,Lando Norris,McLaren,4,18.0
+7,Emilia Romagna Grand Prix,2025-05-18,3,Oscar Piastri,McLaren,1,15.0
+8,Monaco Grand Prix,2025-05-25,1,Lando Norris,McLaren,1,25.0
+8,Monaco Grand Prix,2025-05-25,2,Charles Leclerc,Ferrari,2,18.0
+8,Monaco Grand Prix,2025-05-25,3,Oscar Piastri,McLaren,3,15.0
+9,Spanish Grand Prix,2025-06-01,1,Oscar Piastri,McLaren,1,25.0
+9,Spanish Grand Prix,2025-06-01,2,Lando Norris,McLaren,2,18.0
+9,Spanish Grand Prix,2025-06-01,3,Charles Leclerc,Ferrari,7,15.0
+10,Canadian Grand Prix,2025-06-15,1,George Russell,Mercedes,1,25.0
+10,Canadian Grand Prix,2025-06-15,2,Max Verstappen,Red Bull,2,18.0
+10,Canadian Grand Prix,2025-06-15,3,Andrea Kimi Antonelli,Mercedes,4,15.0
+11,Austrian Grand Prix,2025-06-29,1,Lando Norris,McLaren,1,25.0
+11,Austrian Grand Prix,2025-06-29,2,Oscar Piastri,McLaren,3,18.0
+11,Austrian Grand Prix,2025-06-29,3,Charles Leclerc,Ferrari,2,15.0
+12,British Grand Prix,2025-07-06,1,Lando Norris,McLaren,3,25.0
+12,British Grand Prix,2025-07-06,2,Oscar Piastri,McLaren,2,18.0
+12,British Grand Prix,2025-07-06,3,Nico Hülkenberg,Sauber,19,15.0
+13,Belgian Grand Prix,2025-07-27,1,Oscar Piastri,McLaren,2,25.0
+13,Belgian Grand Prix,2025-07-27,2,Lando Norris,McLaren,1,18.0
+13,Belgian Grand Prix,2025-07-27,3,Charles Leclerc,Ferrari,3,15.0
+14,Hungarian Grand Prix,2025-08-03,1,Lando Norris,McLaren,3,25.0
+14,Hungarian Grand Prix,2025-08-03,2,Oscar Piastri,McLaren,2,18.0
+14,Hungarian Grand Prix,2025-08-03,3,George Russell,Mercedes,4,15.0
+15,Dutch Grand Prix,2025-08-31,1,Oscar Piastri,McLaren,1,25.0
+15,Dutch Grand Prix,2025-08-31,2,Max Verstappen,Red Bull,3,18.0
+15,Dutch Grand Prix,2025-08-31,3,Isack Hadjar,RB F1 Team,4,15.0
+16,Italian Grand Prix,2025-09-07,1,Max Verstappen,Red Bull,1,25.0
+16,Italian Grand Prix,2025-09-07,2,Lando Norris,McLaren,2,18.0
+16,Italian Grand Prix,2025-09-07,3,Oscar Piastri,McLaren,3,15.0
+17,Azerbaijan Grand Prix,2025-09-21,1,Max Verstappen,Red Bull,1,25.0
+17,Azerbaijan Grand Prix,2025-09-21,2,George Russell,Mercedes,5,18.0
+17,Azerbaijan Grand Prix,2025-09-21,3,Carlos Sainz,Williams,2,15.0
+18,Singapore Grand Prix,2025-10-05,1,George Russell,Mercedes,1,25.0
+18,Singapore Grand Prix,2025-10-05,2,Max Verstappen,Red Bull,2,18.0
+18,Singapore Grand Prix,2025-10-05,3,Lando Norris,McLaren,5,15.0
+19,United States Grand Prix,2025-10-19,1,Max Verstappen,Red Bull,1,25.0
+19,United States Grand Prix,2025-10-19,2,Lando Norris,McLaren,2,18.0
+19,United States Grand Prix,2025-10-19,3,Charles Leclerc,Ferrari,3,15.0
+20,Mexico City Grand Prix,2025-10-26,1,Lando Norris,McLaren,1,25.0
+20,Mexico City Grand Prix,2025-10-26,2,Charles Leclerc,Ferrari,2,18.0
+20,Mexico City Grand Prix,2025-10-26,3,Max Verstappen,Red Bull,5,15.0
+21,São Paulo Grand Prix,2025-11-09,1,Lando Norris,McLaren,1,25.0
+21,São Paulo Grand Prix,2025-11-09,2,Andrea Kimi Antonelli,Mercedes,2,18.0
+21,São Paulo Grand Prix,2025-11-09,3,Max Verstappen,Red Bull,19,15.0
+22,Las Vegas Grand Prix,2025-11-23,1,Max Verstappen,Red Bull,2,25.0
+22,Las Vegas Grand Prix,2025-11-23,2,George Russell,Mercedes,4,18.0
+22,Las Vegas Grand Prix,2025-11-23,3,Andrea Kimi Antonelli,Mercedes,17,15.0
+23,Qatar Grand Prix,2025-11-30,1,Max Verstappen,Red Bull,\N,25.0
+23,Qatar Grand Prix,2025-11-30,2,Oscar Piastri,McLaren,\N,18.0
+23,Qatar Grand Prix,2025-11-30,3,Carlos Sainz,Williams,\N,15.0
+24,Abu Dhabi Grand Prix,2025-12-07,1,Max Verstappen,Red Bull,1,25.0
+24,Abu Dhabi Grand Prix,2025-12-07,2,Oscar Piastri,McLaren,3,18.0
+24,Abu Dhabi Grand Prix,2025-12-07,3,Lando Norris,McLaren,2,15.0
