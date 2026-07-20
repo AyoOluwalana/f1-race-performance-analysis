@@ -387,3 +387,6 @@ year,round,race_name,driver_name,code,constructor_name,qualifying_position,q1,q2
 2026,5,Canadian Grand Prix,George Russell,RUS,Mercedes,1,1:13.953,1:13.079,1:12.578,19,0.0,Engine,-18,False
 2026,6,Monaco Grand Prix,Andrea Kimi Antonelli,ANT,Mercedes,1,1:13.599,1:12.704,1:12.051,1,25.0,Finished,0,True
 2026,7,Barcelona-Catalunya Grand Prix,George Russell,RUS,Mercedes,1,1:15.717,1:15.228,1:14.679,2,18.0,Finished,-1,False
+2026,8,Austrian Grand Prix,George Russell,RUS,Mercedes,1,1:07.398,1:06.979,1:06.113,1,25.0,Finished,0,True
+2026,9,British Grand Prix,Andrea Kimi Antonelli,ANT,Mercedes,1,1:29.719,1:28.493,1:28.111,15,0.0,Finished,-14,False
+2026,10,Belgian Grand Prix,Andrea Kimi Antonelli,ANT,Mercedes,1,1:46.304,1:45.142,1:44.361,1,25.0,Finished,0,True

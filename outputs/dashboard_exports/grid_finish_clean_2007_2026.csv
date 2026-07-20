@@ -8044,3 +8044,69 @@ resultId,raceId,driverId,constructorId,number,grid,position,positionText,positio
 27395,1175,807,217,27,9,20,R,20,0.0,29,\N,\N,2,19,1:23.447,\N,5,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,Nico Hülkenberg,HUL,German,Audi,German,Engine,9,-11
 27396,1175,822,216,77,20,21,R,21,0.0,15,\N,\N,3,21,1:25.745,\N,5,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,Valtteri Bottas,BOT,Finnish,Cadillac,American,Engine,20,-1
 27397,1175,840,117,18,21,22,R,22,0.0,5,\N,\N,3,22,1:25.904,\N,6,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,Lance Stroll,STR,Canadian,Aston Martin,British,Gearbox,21,-1
+27398,1176,847,131,63,1,1,1,1,25.0,71,1:26:37.979,5197979,49,6,1:10.683,\N,1,2026,8,Austrian Grand Prix,2026-06-28,George Russell,RUS,British,Mercedes,German,Finished,1,0
+27399,1176,830,9,3,5,2,2,2,18.0,71,+1.611,5199590,57,2,1:10.483,\N,1,2026,8,Austrian Grand Prix,2026-06-28,Max Verstappen,VER,Dutch,Red Bull,Austrian,Finished,5,3
+27400,1176,863,131,12,4,3,3,3,15.0,71,+1.986,5199965,59,1,1:10.374,\N,1,2026,8,Austrian Grand Prix,2026-06-28,Andrea Kimi Antonelli,ANT,Italian,Mercedes,German,Finished,4,1
+27401,1176,857,1,81,7,4,4,4,12.0,71,+21.809,5219788,45,3,1:10.595,\N,1,2026,8,Austrian Grand Prix,2026-06-28,Oscar Piastri,PIA,Australian,McLaren,British,Finished,7,3
+27402,1176,1,6,44,3,5,5,5,10.0,71,+26.393,5224372,45,7,1:10.946,\N,1,2026,8,Austrian Grand Prix,2026-06-28,Lewis Hamilton,HAM,British,Ferrari,Italian,Finished,3,-2
+27403,1176,865,9,6,8,6,6,6,8.0,71,+29.399,5227378,42,8,1:10.947,\N,1,2026,8,Austrian Grand Prix,2026-06-28,Isack Hadjar,HAD,French,Red Bull,Austrian,Finished,8,2
+27404,1176,846,1,1,6,7,7,7,6.0,71,+31.505,5229484,55,5,1:10.652,\N,1,2026,8,Austrian Grand Prix,2026-06-28,Lando Norris,NOR,British,McLaren,British,Finished,6,-1
+27405,1176,844,6,16,2,8,8,8,4.0,71,+45.659,5243638,67,4,1:10.606,\N,1,2026,8,Austrian Grand Prix,2026-06-28,Charles Leclerc,LEC,Monegasque,Ferrari,Italian,Finished,2,-6
+27406,1176,859,215,30,9,9,9,9,2.0,70,\N,\N,55,10,1:11.547,\N,11,2026,8,Austrian Grand Prix,2026-06-28,Liam Lawson,LAW,New Zealander,RB F1 Team,Italian,+1 Lap,9,0
+27407,1176,866,215,41,10,10,10,10,1.0,70,\N,\N,56,11,1:11.587,\N,11,2026,8,Austrian Grand Prix,2026-06-28,Arvid Lindblad,LIN,British,RB F1 Team,Italian,+1 Lap,10,0
+27408,1176,864,217,5,12,11,11,11,0.0,70,\N,\N,59,14,1:11.866,\N,11,2026,8,Austrian Grand Prix,2026-06-28,Gabriel Bortoleto,BOR,Brazilian,Audi,German,+1 Lap,12,1
+27409,1176,807,217,27,14,12,12,12,0.0,70,\N,\N,55,12,1:11.634,\N,11,2026,8,Austrian Grand Prix,2026-06-28,Nico Hülkenberg,HUL,German,Audi,German,+1 Lap,14,2
+27410,1176,842,214,10,11,13,13,13,0.0,70,\N,\N,54,9,1:11.466,\N,11,2026,8,Austrian Grand Prix,2026-06-28,Pierre Gasly,GAS,French,Alpine F1 Team,French,+1 Lap,11,-2
+27411,1176,860,210,87,13,14,14,14,0.0,70,\N,\N,54,15,1:12.207,\N,11,2026,8,Austrian Grand Prix,2026-06-28,Oliver Bearman,BEA,British,Haas F1 Team,American,+1 Lap,13,-1
+27412,1176,861,214,43,16,15,15,15,0.0,70,\N,\N,49,13,1:11.795,\N,11,2026,8,Austrian Grand Prix,2026-06-28,Franco Colapinto,COL,Argentinian ,Alpine F1 Team,French,+1 Lap,16,1
+27413,1176,839,210,31,15,16,16,16,0.0,69,\N,\N,37,17,1:12.979,\N,12,2026,8,Austrian Grand Prix,2026-06-28,Esteban Ocon,OCO,French,Haas F1 Team,American,+2 Laps,15,-1
+27414,1176,848,3,23,18,17,17,17,0.0,69,\N,\N,43,18,1:13.137,\N,12,2026,8,Austrian Grand Prix,2026-06-28,Alexander Albon,ALB,Thai,Williams,British,+2 Laps,18,1
+27415,1176,4,117,14,21,18,18,18,0.0,68,\N,\N,52,16,1:12.501,\N,13,2026,8,Austrian Grand Prix,2026-06-28,Fernando Alonso,ALO,Spanish,Aston Martin,British,+3 Laps,21,3
+27416,1176,840,117,18,22,19,R,19,0.0,45,\N,\N,30,20,1:13.796,\N,132,2026,8,Austrian Grand Prix,2026-06-28,Lance Stroll,STR,Canadian,Aston Martin,British,ERS,22,3
+27417,1176,832,3,55,17,20,R,20,0.0,23,\N,\N,22,19,1:13.694,\N,10,2026,8,Austrian Grand Prix,2026-06-28,Carlos Sainz,SAI,Spanish,Williams,British,Electrical,17,-3
+27418,1176,815,216,11,19,21,R,21,0.0,4,\N,\N,3,21,1:14.448,\N,23,2026,8,Austrian Grand Prix,2026-06-28,Sergio Pérez,PER,Mexican,Cadillac,American,Brakes,19,-2
+27419,1176,822,216,77,20,22,R,22,0.0,2,\N,\N,\N,\N,\N,\N,23,2026,8,Austrian Grand Prix,2026-06-28,Valtteri Bottas,BOT,Finnish,Cadillac,American,Brakes,20,-2
+27420,1177,844,6,16,2,1,1,1,25.0,52,1:27:11.335,5231335,43,8,1:32.871,\N,1,2026,9,British Grand Prix,2026-07-05,Charles Leclerc,LEC,Monegasque,Ferrari,Italian,Finished,2,1
+27421,1177,847,131,63,4,2,2,2,18.0,52,+0.427,5231762,36,5,1:32.489,\N,1,2026,9,British Grand Prix,2026-07-05,George Russell,RUS,British,Mercedes,German,Finished,4,2
+27422,1177,1,6,44,3,3,3,3,15.0,52,+0.772,5232107,25,4,1:32.309,\N,1,2026,9,British Grand Prix,2026-07-05,Lewis Hamilton,HAM,British,Ferrari,Italian,Finished,3,0
+27423,1177,846,1,1,6,4,4,4,12.0,52,+1.149,5232484,45,6,1:32.625,\N,1,2026,9,British Grand Prix,2026-07-05,Lando Norris,NOR,British,McLaren,British,Finished,6,2
+27424,1177,865,9,6,5,5,5,5,10.0,52,+1.598,5232933,40,3,1:32.268,\N,1,2026,9,British Grand Prix,2026-07-05,Isack Hadjar,HAD,French,Red Bull,Austrian,Finished,5,0
+27425,1177,859,215,30,10,6,6,6,8.0,52,+2.023,5233358,45,12,1:33.648,\N,1,2026,9,British Grand Prix,2026-07-05,Liam Lawson,LAW,New Zealander,RB F1 Team,Italian,Finished,10,4
+27426,1177,866,215,41,9,7,7,7,6.0,52,+2.214,5233549,29,11,1:33.632,\N,1,2026,9,British Grand Prix,2026-07-05,Arvid Lindblad,LIN,British,RB F1 Team,Italian,Finished,9,2
+27427,1177,864,217,5,11,8,8,8,4.0,52,+2.413,5233748,30,13,1:33.650,\N,1,2026,9,British Grand Prix,2026-07-05,Gabriel Bortoleto,BOR,Brazilian,Audi,German,Finished,11,3
+27428,1177,861,214,43,19,9,9,9,2.0,52,+3.229,5234564,25,16,1:34.281,\N,1,2026,9,British Grand Prix,2026-07-05,Franco Colapinto,COL,Argentinian ,Alpine F1 Team,French,Finished,19,10
+27429,1177,842,214,10,15,10,10,10,1.0,52,+3.445,5234780,44,15,1:34.179,\N,1,2026,9,British Grand Prix,2026-07-05,Pierre Gasly,GAS,French,Alpine F1 Team,French,Finished,15,5
+27430,1177,857,1,81,8,11,11,11,0.0,52,+4.014,5235349,42,9,1:32.917,\N,1,2026,9,British Grand Prix,2026-07-05,Oscar Piastri,PIA,Australian,McLaren,British,Finished,8,-3
+27431,1177,860,210,87,13,12,12,12,0.0,52,+5.245,5236580,31,17,1:34.455,\N,1,2026,9,British Grand Prix,2026-07-05,Oliver Bearman,BEA,British,Haas F1 Team,American,Finished,13,1
+27432,1177,839,210,31,17,13,13,13,0.0,52,+5.512,5236847,43,18,1:34.792,\N,1,2026,9,British Grand Prix,2026-07-05,Esteban Ocon,OCO,French,Haas F1 Team,American,Finished,17,4
+27433,1177,815,216,11,20,14,14,14,0.0,52,+7.403,5238738,44,19,1:35.520,\N,1,2026,9,British Grand Prix,2026-07-05,Sergio Pérez,PER,Mexican,Cadillac,American,Finished,20,6
+27434,1177,863,131,12,1,15,15,15,0.0,52,+8.005,5239340,37,1,1:31.777,\N,1,2026,9,British Grand Prix,2026-07-05,Andrea Kimi Antonelli,ANT,Italian,Mercedes,German,Finished,1,-14
+27435,1177,822,216,77,18,16,16,16,0.0,52,+8.162,5239497,31,21,1:35.893,\N,1,2026,9,British Grand Prix,2026-07-05,Valtteri Bottas,BOT,Finnish,Cadillac,American,Finished,18,2
+27436,1177,832,3,55,14,17,17,17,0.0,51,\N,\N,51,7,1:32.734,\N,11,2026,9,British Grand Prix,2026-07-05,Carlos Sainz,SAI,Spanish,Williams,British,+1 Lap,14,-3
+27437,1177,4,117,14,21,18,18,18,0.0,51,\N,\N,50,20,1:35.827,\N,11,2026,9,British Grand Prix,2026-07-05,Fernando Alonso,ALO,Spanish,Aston Martin,British,+1 Lap,21,3
+27438,1177,840,117,18,22,19,19,19,0.0,51,\N,\N,41,22,1:37.232,\N,11,2026,9,British Grand Prix,2026-07-05,Lance Stroll,STR,Canadian,Aston Martin,British,+1 Lap,22,3
+27439,1177,830,9,3,7,20,20,20,0.0,46,\N,\N,40,2,1:32.101,\N,20,2026,9,British Grand Prix,2026-07-05,Max Verstappen,VER,Dutch,Red Bull,Austrian,Spun off,7,-13
+27440,1177,848,3,23,16,21,R,21,0.0,43,\N,\N,42,14,1:33.867,\N,130,2026,9,British Grand Prix,2026-07-05,Alexander Albon,ALB,Thai,Williams,British,Collision damage,16,-5
+27441,1177,807,217,27,12,22,R,22,0.0,36,\N,\N,36,10,1:33.433,\N,6,2026,9,British Grand Prix,2026-07-05,Nico Hülkenberg,HUL,German,Audi,German,Gearbox,12,-10
+27442,1178,863,131,12,1,1,1,1,25.0,44,1:24:42.479,5082479,41,2,1:49.098,\N,1,2026,10,Belgian Grand Prix,2026-07-19,Andrea Kimi Antonelli,ANT,Italian,Mercedes,German,Finished,1,0
+27443,1178,844,6,16,4,2,2,2,18.0,44,+1.952,5084431,23,4,1:49.333,\N,1,2026,10,Belgian Grand Prix,2026-07-19,Charles Leclerc,LEC,Monegasque,Ferrari,Italian,Finished,4,2
+27444,1178,830,9,3,2,3,3,3,15.0,44,+11.586,5094065,23,7,1:49.618,\N,1,2026,10,Belgian Grand Prix,2026-07-19,Max Verstappen,VER,Dutch,Red Bull,Austrian,Finished,2,-1
+27445,1178,1,6,44,5,4,4,4,12.0,44,+17.245,5099724,33,5,1:49.454,\N,1,2026,10,Belgian Grand Prix,2026-07-19,Lewis Hamilton,HAM,British,Ferrari,Italian,Finished,5,1
+27446,1178,857,1,81,6,5,5,5,10.0,44,+18.988,5101467,23,6,1:49.562,\N,1,2026,10,Belgian Grand Prix,2026-07-19,Oscar Piastri,PIA,Australian,McLaren,British,Finished,6,1
+27447,1178,865,9,6,21,6,6,6,8.0,44,+23.307,5105786,44,3,1:49.298,\N,1,2026,10,Belgian Grand Prix,2026-07-19,Isack Hadjar,HAD,French,Red Bull,Austrian,Finished,21,15
+27448,1178,846,1,1,13,7,7,7,6.0,44,+24.014,5106493,44,1,1:48.890,\N,1,2026,10,Belgian Grand Prix,2026-07-19,Lando Norris,NOR,British,McLaren,British,Finished,13,6
+27449,1178,864,217,5,8,8,8,8,4.0,44,+49.140,5131619,22,8,1:50.334,\N,1,2026,10,Belgian Grand Prix,2026-07-19,Gabriel Bortoleto,BOR,Brazilian,Audi,German,Finished,8,0
+27450,1178,866,215,41,7,9,9,9,2.0,44,+50.406,5132885,23,10,1:50.536,\N,1,2026,10,Belgian Grand Prix,2026-07-19,Arvid Lindblad,LIN,British,RB F1 Team,Italian,Finished,7,-2
+27451,1178,861,214,43,11,10,10,10,1.0,44,+76.037,5158516,42,14,1:51.162,\N,1,2026,10,Belgian Grand Prix,2026-07-19,Franco Colapinto,COL,Argentinian ,Alpine F1 Team,French,Finished,11,1
+27452,1178,842,214,10,10,11,11,11,0.0,44,+76.991,5159470,39,12,1:51.101,\N,1,2026,10,Belgian Grand Prix,2026-07-19,Pierre Gasly,GAS,French,Alpine F1 Team,French,Finished,10,-1
+27453,1178,859,215,30,9,12,12,12,0.0,44,+77.523,5160002,44,11,1:51.075,\N,1,2026,10,Belgian Grand Prix,2026-07-19,Liam Lawson,LAW,New Zealander,RB F1 Team,Italian,Finished,9,-3
+27454,1178,807,217,27,12,13,13,13,0.0,44,+78.348,5160827,41,9,1:50.503,\N,1,2026,10,Belgian Grand Prix,2026-07-19,Nico Hülkenberg,HUL,German,Audi,German,Finished,12,-1
+27455,1178,860,210,87,14,14,14,14,0.0,44,+94.465,5176944,22,13,1:51.109,\N,1,2026,10,Belgian Grand Prix,2026-07-19,Oliver Bearman,BEA,British,Haas F1 Team,American,Finished,14,0
+27456,1178,848,3,23,15,15,15,15,0.0,44,+104.684,5187163,21,16,1:51.894,\N,1,2026,10,Belgian Grand Prix,2026-07-19,Alexander Albon,ALB,Thai,Williams,British,Finished,15,0
+27457,1178,832,3,55,19,16,16,16,0.0,44,+105.856,5188335,24,15,1:51.363,\N,1,2026,10,Belgian Grand Prix,2026-07-19,Carlos Sainz,SAI,Spanish,Williams,British,Finished,19,3
+27458,1178,839,210,31,16,17,17,17,0.0,44,+110.925,5193404,44,17,1:51.900,\N,1,2026,10,Belgian Grand Prix,2026-07-19,Esteban Ocon,OCO,French,Haas F1 Team,American,Finished,16,-1
+27459,1178,822,216,77,17,18,18,18,0.0,43,\N,\N,35,18,1:52.011,\N,11,2026,10,Belgian Grand Prix,2026-07-19,Valtteri Bottas,BOT,Finnish,Cadillac,American,+1 Lap,17,-1
+27460,1178,4,117,14,22,19,19,19,0.0,42,\N,\N,34,19,1:52.948,\N,12,2026,10,Belgian Grand Prix,2026-07-19,Fernando Alonso,ALO,Spanish,Aston Martin,British,+2 Laps,22,3
+27461,1178,840,117,18,20,20,R,20,0.0,25,\N,\N,21,21,1:53.980,\N,6,2026,10,Belgian Grand Prix,2026-07-19,Lance Stroll,STR,Canadian,Aston Martin,British,Gearbox,20,0
+27462,1178,815,216,11,18,21,R,21,0.0,13,\N,\N,10,20,1:53.520,\N,22,2026,10,Belgian Grand Prix,2026-07-19,Sergio Pérez,PER,Mexican,Cadillac,American,Suspension,18,-3
+27463,1178,847,131,63,3,22,R,22,0.0,0,\N,\N,\N,\N,\N,\N,4,2026,10,Belgian Grand Prix,2026-07-19,George Russell,RUS,British,Mercedes,German,Collision,3,-19

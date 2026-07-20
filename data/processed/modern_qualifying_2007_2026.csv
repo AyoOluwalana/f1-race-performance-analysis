@@ -8123,3 +8123,69 @@ year,round,race_name,driver_name,code,constructor_name,qualifying_position,q1,q2
 2026,7,Barcelona-Catalunya Grand Prix,Valtteri Bottas,BOT,Cadillac,20,1:17.757,\N,\N
 2026,7,Barcelona-Catalunya Grand Prix,Lance Stroll,STR,Aston Martin,21,1:18.758,\N,\N
 2026,7,Barcelona-Catalunya Grand Prix,Fernando Alonso,ALO,Aston Martin,22,1:18.815,\N,\N
+2026,8,Austrian Grand Prix,George Russell,RUS,Mercedes,1,1:07.398,1:06.979,1:06.113
+2026,8,Austrian Grand Prix,Charles Leclerc,LEC,Ferrari,2,1:07.543,1:07.030,1:06.349
+2026,8,Austrian Grand Prix,Lewis Hamilton,HAM,Ferrari,3,1:07.290,1:06.994,1:06.408
+2026,8,Austrian Grand Prix,Andrea Kimi Antonelli,ANT,Mercedes,4,1:07.083,1:06.763,1:06.414
+2026,8,Austrian Grand Prix,Max Verstappen,VER,Red Bull,5,1:07.407,1:07.183,1:06.475
+2026,8,Austrian Grand Prix,Lando Norris,NOR,McLaren,6,1:07.259,1:06.897,1:06.502
+2026,8,Austrian Grand Prix,Oscar Piastri,PIA,McLaren,7,1:07.487,1:06.890,1:06.511
+2026,8,Austrian Grand Prix,Isack Hadjar,HAD,Red Bull,8,1:07.408,1:07.086,1:06.632
+2026,8,Austrian Grand Prix,Liam Lawson,LAW,RB F1 Team,9,1:07.385,1:07.136,1:06.955
+2026,8,Austrian Grand Prix,Arvid Lindblad,LIN,RB F1 Team,10,1:07.549,1:07.155,1:07.007
+2026,8,Austrian Grand Prix,Pierre Gasly,GAS,Alpine F1 Team,11,1:08.038,1:07.223,\N
+2026,8,Austrian Grand Prix,Gabriel Bortoleto,BOR,Audi,12,1:08.035,1:07.293,\N
+2026,8,Austrian Grand Prix,Oliver Bearman,BEA,Haas F1 Team,13,1:08.061,1:07.523,\N
+2026,8,Austrian Grand Prix,Nico Hülkenberg,HUL,Audi,14,1:08.066,1:07.611,\N
+2026,8,Austrian Grand Prix,Esteban Ocon,OCO,Haas F1 Team,15,1:08.231,1:07.817,\N
+2026,8,Austrian Grand Prix,Franco Colapinto,COL,Alpine F1 Team,16,1:07.894,1:08.171,\N
+2026,8,Austrian Grand Prix,Carlos Sainz,SAI,Williams,17,1:08.252,\N,\N
+2026,8,Austrian Grand Prix,Alexander Albon,ALB,Williams,18,1:08.509,\N,\N
+2026,8,Austrian Grand Prix,Sergio Pérez,PER,Cadillac,19,1:08.945,\N,\N
+2026,8,Austrian Grand Prix,Valtteri Bottas,BOT,Cadillac,20,1:09.030,\N,\N
+2026,8,Austrian Grand Prix,Fernando Alonso,ALO,Aston Martin,21,1:09.942,\N,\N
+2026,8,Austrian Grand Prix,Lance Stroll,STR,Aston Martin,22,1:10.363,\N,\N
+2026,9,British Grand Prix,Andrea Kimi Antonelli,ANT,Mercedes,1,1:29.719,1:28.493,1:28.111
+2026,9,British Grand Prix,Charles Leclerc,LEC,Ferrari,2,1:29.534,1:28.626,1:28.286
+2026,9,British Grand Prix,Lewis Hamilton,HAM,Ferrari,3,1:29.644,1:28.864,1:28.458
+2026,9,British Grand Prix,George Russell,RUS,Mercedes,4,1:29.985,1:28.920,1:28.481
+2026,9,British Grand Prix,Isack Hadjar,HAD,Red Bull,5,1:29.276,1:29.069,1:28.746
+2026,9,British Grand Prix,Lando Norris,NOR,McLaren,6,1:30.186,1:29.383,1:28.877
+2026,9,British Grand Prix,Max Verstappen,VER,Red Bull,7,1:29.549,1:29.113,1:28.893
+2026,9,British Grand Prix,Oscar Piastri,PIA,McLaren,8,1:29.971,1:29.218,1:29.032
+2026,9,British Grand Prix,Arvid Lindblad,LIN,RB F1 Team,9,1:29.661,1:29.324,1:29.305
+2026,9,British Grand Prix,Liam Lawson,LAW,RB F1 Team,10,1:29.300,1:29.429,1:29.716
+2026,9,British Grand Prix,Gabriel Bortoleto,BOR,Audi,11,1:30.269,1:29.461,\N
+2026,9,British Grand Prix,Pierre Gasly,GAS,Alpine F1 Team,12,1:30.345,1:30.063,\N
+2026,9,British Grand Prix,Nico Hülkenberg,HUL,Audi,13,1:29.539,1:30.076,\N
+2026,9,British Grand Prix,Oliver Bearman,BEA,Haas F1 Team,14,1:30.570,1:30.501,\N
+2026,9,British Grand Prix,Carlos Sainz,SAI,Williams,15,1:30.562,1:30.623,\N
+2026,9,British Grand Prix,Alexander Albon,ALB,Williams,16,1:30.638,1:31.341,\N
+2026,9,British Grand Prix,Esteban Ocon,OCO,Haas F1 Team,17,1:30.680,\N,\N
+2026,9,British Grand Prix,Valtteri Bottas,BOT,Cadillac,18,1:31.227,\N,\N
+2026,9,British Grand Prix,Franco Colapinto,COL,Alpine F1 Team,19,1:31.321,\N,\N
+2026,9,British Grand Prix,Sergio Pérez,PER,Cadillac,20,1:31.451,\N,\N
+2026,9,British Grand Prix,Lance Stroll,STR,Aston Martin,21,1:32.863,\N,\N
+2026,9,British Grand Prix,Fernando Alonso,ALO,Aston Martin,22,1:33.025,\N,\N
+2026,10,Belgian Grand Prix,Andrea Kimi Antonelli,ANT,Mercedes,1,1:46.304,1:45.142,1:44.361
+2026,10,Belgian Grand Prix,Max Verstappen,VER,Red Bull,2,1:45.930,1:45.589,1:44.678
+2026,10,Belgian Grand Prix,Lando Norris,NOR,McLaren,3,1:45.865,1:45.454,1:44.801
+2026,10,Belgian Grand Prix,George Russell,RUS,Mercedes,4,1:46.185,1:45.689,1:44.869
+2026,10,Belgian Grand Prix,Charles Leclerc,LEC,Ferrari,5,1:46.278,1:45.397,1:44.893
+2026,10,Belgian Grand Prix,Lewis Hamilton,HAM,Ferrari,6,1:46.124,1:45.543,1:44.895
+2026,10,Belgian Grand Prix,Oscar Piastri,PIA,McLaren,7,1:46.433,1:45.671,1:45.016
+2026,10,Belgian Grand Prix,Arvid Lindblad,LIN,RB F1 Team,8,1:46.191,1:45.629,1:45.143
+2026,10,Belgian Grand Prix,Gabriel Bortoleto,BOR,Audi,9,1:46.609,1:46.082,1:45.628
+2026,10,Belgian Grand Prix,Isack Hadjar,HAD,Red Bull,10,1:46.062,1:45.823,\N
+2026,10,Belgian Grand Prix,Liam Lawson,LAW,RB F1 Team,11,1:46.501,1:46.120,\N
+2026,10,Belgian Grand Prix,Pierre Gasly,GAS,Alpine F1 Team,12,1:46.679,1:46.331,\N
+2026,10,Belgian Grand Prix,Franco Colapinto,COL,Alpine F1 Team,13,1:46.795,1:46.392,\N
+2026,10,Belgian Grand Prix,Nico Hülkenberg,HUL,Audi,14,1:46.893,1:46.671,\N
+2026,10,Belgian Grand Prix,Carlos Sainz,SAI,Williams,15,1:47.080,1:46.777,\N
+2026,10,Belgian Grand Prix,Oliver Bearman,BEA,Haas F1 Team,16,1:47.113,1:46.779,\N
+2026,10,Belgian Grand Prix,Alexander Albon,ALB,Williams,17,1:47.120,\N,\N
+2026,10,Belgian Grand Prix,Esteban Ocon,OCO,Haas F1 Team,18,1:47.801,\N,\N
+2026,10,Belgian Grand Prix,Valtteri Bottas,BOT,Cadillac,19,1:47.823,\N,\N
+2026,10,Belgian Grand Prix,Sergio Pérez,PER,Cadillac,20,1:47.971,\N,\N
+2026,10,Belgian Grand Prix,Fernando Alonso,ALO,Aston Martin,21,1:50.002,\N,\N
+2026,10,Belgian Grand Prix,Lance Stroll,STR,Aston Martin,22,1:50.177,\N,\N
