@@ -390,3 +390,4 @@ year,round,race_name,driver_name,code,constructor_name,qualifying_position,q1,q2
 2026,8,Austrian Grand Prix,George Russell,RUS,Mercedes,1,1:07.398,1:06.979,1:06.113,1,25.0,Finished,0,True
 2026,9,British Grand Prix,Andrea Kimi Antonelli,ANT,Mercedes,1,1:29.719,1:28.493,1:28.111,15,0.0,Finished,-14,False
 2026,10,Belgian Grand Prix,Andrea Kimi Antonelli,ANT,Mercedes,1,1:46.304,1:45.142,1:44.361,1,25.0,Finished,0,True
+2026,11,Hungarian Grand Prix,Lando Norris,NOR,McLaren,1,1:18.277,1:17.456,1:17.207,1,25.0,Finished,0,True

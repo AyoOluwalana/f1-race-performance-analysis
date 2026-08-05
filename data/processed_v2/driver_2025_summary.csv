@@ -1,0 +1,22 @@
+driver_name,race_weekends,championship_points,race_wins,sprint_wins,race_podiums,sprint_podiums,race_top10,sprint_top8,average_race_finish,average_sprint_finish,race_entries,sprint_entries,constructor_name
+Lando Norris,24,423.0,7,2,18,4,21,5,4.25,5.666666666666667,24,6,McLaren
+Max Verstappen,24,421.0,8,2,15,3,23,5,3.6666666666666665,5.0,24,6,Red Bull
+Oscar Piastri,24,410.0,7,1,16,4,22,4,4.208333333333333,7.5,24,6,McLaren
+George Russell,24,319.0,2,0,9,3,23,5,4.541666666666667,4.5,24,6,Mercedes
+Charles Leclerc,24,242.0,0,0,7,0,20,4,6.75,8.666666666666666,24,6,Ferrari
+Lewis Hamilton,24,156.0,0,1,0,2,19,4,8.5,7.833333333333333,24,6,Ferrari
+Andrea Kimi Antonelli,24,150.0,0,0,3,1,14,5,9.833333333333334,7.833333333333333,24,6,Mercedes
+Alexander Albon,24,73.0,0,0,0,0,11,2,11.041666666666666,11.833333333333334,24,6,Williams
+Carlos Sainz,24,64.0,0,0,2,1,10,3,12.166666666666666,11.166666666666666,24,6,Williams
+Fernando Alonso,24,56.0,0,0,0,0,10,3,11.875,12.5,24,6,Aston Martin
+Isack Hadjar,24,51.0,0,0,1,0,10,4,11.791666666666666,10.333333333333334,24,6,RB F1 Team
+Nico Hülkenberg,24,51.0,0,0,1,0,9,1,12.791666666666666,15.0,24,6,Sauber
+Oliver Bearman,24,41.0,0,0,0,0,9,1,11.791666666666666,12.5,24,6,Haas F1 Team
+Esteban Ocon,24,38.0,0,0,0,0,9,1,12.5,12.5,24,6,Haas F1 Team
+Liam Lawson,24,38.0,0,0,0,0,7,2,12.791666666666666,12.666666666666666,24,6,RB F1 Team
+Lance Stroll,23,33.0,0,0,0,0,6,3,13.695652173913043,12.0,23,6,Aston Martin
+Yuki Tsunoda,24,33.0,0,0,0,0,7,4,12.583333333333334,8.0,24,6,Red Bull
+Pierre Gasly,24,22.0,0,0,0,0,5,3,14.583333333333334,12.666666666666666,24,6,Alpine F1 Team
+Gabriel Bortoleto,24,19.0,0,0,0,0,5,1,14.25,13.666666666666666,24,6,Sauber
+Franco Colapinto,18,0.0,0,0,0,0,0,0,16.055555555555557,18.25,18,4,Alpine F1 Team
+Jack Doohan,6,0.0,0,0,0,0,0,0,16.333333333333332,18.0,6,2,Alpine F1 Team

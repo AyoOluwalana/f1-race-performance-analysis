@@ -1,22 +1,22 @@
-driver_name,races,total_points,wins,podiums,top_10_finishes,average_finish_position
-Lando Norris,24,394.0,7,18,21,4.25
-Max Verstappen,24,389.0,8,15,23,3.6666666666666665
-Oscar Piastri,24,381.0,7,16,22,4.208333333333333
-George Russell,24,289.0,2,9,23,4.541666666666667
-Charles Leclerc,24,225.0,0,7,20,6.75
-Andrea Kimi Antonelli,24,135.0,0,3,14,9.833333333333334
-Lewis Hamilton,24,135.0,0,0,19,8.5
-Alexander Albon,24,70.0,0,0,11,11.041666666666666
-Carlos Sainz,24,54.0,0,2,10,12.166666666666666
-Nico Hülkenberg,24,51.0,0,1,9,12.791666666666666
-Fernando Alonso,24,51.0,0,0,10,11.875
-Isack Hadjar,24,50.0,0,1,10,11.791666666666666
-Oliver Bearman,24,39.0,0,0,9,11.791666666666666
-Liam Lawson,24,38.0,0,0,7,12.791666666666666
-Esteban Ocon,24,34.0,0,0,9,12.5
-Lance Stroll,23,29.0,0,0,6,13.695652173913043
-Yuki Tsunoda,24,21.0,0,0,7,12.583333333333334
-Pierre Gasly,24,20.0,0,0,5,14.583333333333334
-Gabriel Bortoleto,24,19.0,0,0,5,14.25
-Franco Colapinto,18,0.0,0,0,0,16.055555555555557
-Jack Doohan,6,0.0,0,0,0,16.333333333333332
+driver_name,constructor_name,races,total_points,wins,podiums,top_10_finishes,average_finish_position
+Lando Norris,McLaren,24,394.0,7,18,21,4.25
+Max Verstappen,Red Bull,24,389.0,8,15,23,3.6666666666666665
+Oscar Piastri,McLaren,24,381.0,7,16,22,4.208333333333333
+George Russell,Mercedes,24,289.0,2,9,23,4.541666666666667
+Charles Leclerc,Ferrari,24,225.0,0,7,20,6.75
+Andrea Kimi Antonelli,Mercedes,24,135.0,0,3,14,9.833333333333334
+Lewis Hamilton,Ferrari,24,135.0,0,0,19,8.5
+Alexander Albon,Williams,24,70.0,0,0,11,11.041666666666666
+Carlos Sainz,Williams,24,54.0,0,2,10,12.166666666666666
+Nico Hülkenberg,Sauber,24,51.0,0,1,9,12.791666666666666
+Fernando Alonso,Aston Martin,24,51.0,0,0,10,11.875
+Isack Hadjar,RB F1 Team,24,50.0,0,1,10,11.791666666666666
+Oliver Bearman,Haas F1 Team,24,39.0,0,0,9,11.791666666666666
+Liam Lawson,RB F1 Team,24,38.0,0,0,7,12.791666666666666
+Esteban Ocon,Haas F1 Team,24,34.0,0,0,9,12.5
+Lance Stroll,Aston Martin,23,29.0,0,0,6,13.695652173913043
+Yuki Tsunoda,Red Bull,24,21.0,0,0,7,12.583333333333334
+Pierre Gasly,Alpine F1 Team,24,20.0,0,0,5,14.583333333333334
+Gabriel Bortoleto,Sauber,24,19.0,0,0,5,14.25
+Franco Colapinto,Alpine F1 Team,18,0.0,0,0,0,16.055555555555557
+Jack Doohan,Alpine F1 Team,6,0.0,0,0,0,16.333333333333332

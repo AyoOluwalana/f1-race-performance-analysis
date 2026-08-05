@@ -1,12 +1,12 @@
 constructor_comparison_name,points_2025,wins_2025,podiums_2025,top_10_finishes_2025,points_2026_so_far,wins_2026_so_far,podiums_2026_so_far,top_10_finishes_2026_so_far
-Mercedes,424.0,2,12,37,311.0,8,13,15
-Ferrari,360.0,0,7,39,248.0,2,9,18
-McLaren,775.0,14,34,43,152.0,0,4,13
-Red Bull,410.0,8,15,30,142.0,0,3,14
+Mercedes,424.0,2,12,37,332.0,8,14,17
+Ferrari,360.0,0,7,39,270.0,2,9,20
+McLaren,775.0,14,34,43,177.0,1,5,14
+Red Bull,410.0,8,15,30,168.0,0,4,16
 Alpine F1 Team,20.0,0,0,5,61.0,0,1,13
-RB F1 Team,88.0,0,1,17,54.0,0,0,13
+RB F1 Team,88.0,0,1,17,59.0,0,0,15
 Haas F1 Team,73.0,0,0,18,20.0,0,0,5
+Audi,70.0,0,1,14,12.0,0,0,4
 Williams,124.0,0,2,21,11.0,0,0,5
-Audi,70.0,0,1,14,10.0,0,0,3
 Aston Martin,80.0,0,0,16,1.0,0,0,1
 Cadillac,0.0,0,0,0,0.0,0,0,0

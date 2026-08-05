@@ -1,0 +1,19 @@
+round,race_name,date,positionOrder,driver_name,constructor_name,grid,points
+23,Qatar Grand Prix,2025-11-30,3,Lando Norris,McLaren,3.0,6.0
+23,Qatar Grand Prix,2025-11-30,2,George Russell,Mercedes,2.0,7.0
+23,Qatar Grand Prix,2025-11-30,1,Oscar Piastri,McLaren,1.0,8.0
+21,São Paulo Grand Prix,2025-11-09,3,George Russell,Mercedes,4.0,6.0
+21,São Paulo Grand Prix,2025-11-09,2,Andrea Kimi Antonelli,Mercedes,2.0,7.0
+21,São Paulo Grand Prix,2025-11-09,1,Lando Norris,McLaren,1.0,8.0
+19,United States Grand Prix,2025-10-19,3,Carlos Sainz,Williams,7.0,6.0
+19,United States Grand Prix,2025-10-19,2,George Russell,Mercedes,5.0,7.0
+19,United States Grand Prix,2025-10-19,1,Max Verstappen,Red Bull,1.0,8.0
+13,Belgian Grand Prix,2025-07-27,3,Lando Norris,McLaren,3.0,6.0
+13,Belgian Grand Prix,2025-07-27,2,Oscar Piastri,McLaren,1.0,7.0
+13,Belgian Grand Prix,2025-07-27,1,Max Verstappen,Red Bull,2.0,8.0
+6,Miami Grand Prix,2025-05-04,3,Lewis Hamilton,Ferrari,7.0,6.0
+6,Miami Grand Prix,2025-05-04,2,Oscar Piastri,McLaren,2.0,7.0
+6,Miami Grand Prix,2025-05-04,1,Lando Norris,McLaren,3.0,8.0
+2,Chinese Grand Prix,2025-03-23,3,Max Verstappen,Red Bull,2.0,6.0
+2,Chinese Grand Prix,2025-03-23,2,Oscar Piastri,McLaren,3.0,7.0
+2,Chinese Grand Prix,2025-03-23,1,Lewis Hamilton,Ferrari,1.0,8.0

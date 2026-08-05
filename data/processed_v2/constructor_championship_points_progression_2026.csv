@@ -1,0 +1,331 @@
+round,session,is_race,is_sprint,race_name,date,constructor_name,points,cumulative_points
+1,Race,True,False,Australian Grand Prix,2026-03-08,Alpine F1 Team,1.0,1.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,Alpine F1 Team,0.0,1.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,Alpine F1 Team,0.0,1.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,Alpine F1 Team,0.0,1.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,Alpine F1 Team,8.0,9.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,Alpine F1 Team,1.0,10.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,Alpine F1 Team,6.0,16.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,Alpine F1 Team,0.0,16.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,Alpine F1 Team,1.0,17.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,Alpine F1 Team,0.0,17.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,Alpine F1 Team,4.0,21.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,Alpine F1 Team,0.0,21.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,Alpine F1 Team,0.0,21.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,Alpine F1 Team,0.0,21.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,Alpine F1 Team,8.0,29.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,Alpine F1 Team,4.0,33.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,Alpine F1 Team,15.0,48.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,Alpine F1 Team,0.0,48.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,Alpine F1 Team,6.0,54.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,Alpine F1 Team,4.0,58.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,Alpine F1 Team,0.0,58.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,Alpine F1 Team,0.0,58.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,Alpine F1 Team,0.0,58.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,Alpine F1 Team,0.0,58.0
+9,Race,True,False,British Grand Prix,2026-07-05,Alpine F1 Team,2.0,60.0
+9,Race,True,False,British Grand Prix,2026-07-05,Alpine F1 Team,1.0,61.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,Alpine F1 Team,1.0,62.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,Alpine F1 Team,0.0,62.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,Alpine F1 Team,0.0,62.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,Alpine F1 Team,0.0,62.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,Aston Martin,0.0,0.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,Aston Martin,0.0,0.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,Aston Martin,0.0,0.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,Aston Martin,0.0,0.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,Aston Martin,0.0,0.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,Aston Martin,0.0,0.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,Aston Martin,0.0,0.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,Aston Martin,0.0,0.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,Aston Martin,0.0,0.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,Aston Martin,0.0,0.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,Aston Martin,0.0,0.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,Aston Martin,0.0,0.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,Aston Martin,0.0,0.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,Aston Martin,0.0,0.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,Aston Martin,0.0,0.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,Aston Martin,0.0,0.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,Aston Martin,1.0,1.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,Aston Martin,0.0,1.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,Aston Martin,0.0,1.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,Aston Martin,0.0,1.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,Aston Martin,0.0,1.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,Aston Martin,0.0,1.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,Aston Martin,0.0,1.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,Aston Martin,0.0,1.0
+9,Race,True,False,British Grand Prix,2026-07-05,Aston Martin,0.0,1.0
+9,Race,True,False,British Grand Prix,2026-07-05,Aston Martin,0.0,1.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,Aston Martin,0.0,1.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,Aston Martin,0.0,1.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,Aston Martin,0.0,1.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,Aston Martin,0.0,1.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,Audi,2.0,2.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,Audi,0.0,2.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,Audi,0.0,2.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,Audi,0.0,2.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,Audi,0.0,2.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,Audi,0.0,2.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,Audi,0.0,2.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,Audi,0.0,2.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,Audi,0.0,2.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,Audi,0.0,2.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,Audi,0.0,2.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,Audi,0.0,2.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,Audi,0.0,2.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,Audi,0.0,2.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,Audi,0.0,2.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,Audi,0.0,2.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,Audi,0.0,2.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,Audi,0.0,2.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,Audi,0.0,2.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,Audi,0.0,2.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,Audi,0.0,2.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,Audi,0.0,2.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,Audi,0.0,2.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,Audi,0.0,2.0
+9,Race,True,False,British Grand Prix,2026-07-05,Audi,4.0,6.0
+9,Race,True,False,British Grand Prix,2026-07-05,Audi,0.0,6.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,Audi,4.0,10.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,Audi,0.0,10.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,Audi,2.0,12.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,Audi,0.0,12.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,Cadillac,0.0,0.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,Cadillac,0.0,0.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,Cadillac,0.0,0.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,Cadillac,0.0,0.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,Cadillac,0.0,0.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,Cadillac,0.0,0.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,Cadillac,0.0,0.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,Cadillac,0.0,0.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,Cadillac,0.0,0.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,Cadillac,0.0,0.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,Cadillac,0.0,0.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,Cadillac,0.0,0.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,Cadillac,0.0,0.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,Cadillac,0.0,0.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,Cadillac,0.0,0.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,Cadillac,0.0,0.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,Cadillac,0.0,0.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,Cadillac,0.0,0.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,Cadillac,0.0,0.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,Cadillac,0.0,0.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,Cadillac,0.0,0.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,Cadillac,0.0,0.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,Cadillac,0.0,0.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,Cadillac,0.0,0.0
+9,Race,True,False,British Grand Prix,2026-07-05,Cadillac,0.0,0.0
+9,Race,True,False,British Grand Prix,2026-07-05,Cadillac,0.0,0.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,Cadillac,0.0,0.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,Cadillac,0.0,0.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,Cadillac,0.0,0.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,Cadillac,0.0,0.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,Ferrari,15.0,15.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,Ferrari,12.0,27.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,Ferrari,7.0,34.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,Ferrari,6.0,40.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,Ferrari,15.0,55.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,Ferrari,12.0,67.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,Ferrari,15.0,82.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,Ferrari,8.0,90.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,Ferrari,6.0,96.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,Ferrari,2.0,98.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,Ferrari,8.0,106.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,Ferrari,6.0,112.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,Ferrari,4.0,116.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,Ferrari,3.0,119.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,Ferrari,18.0,137.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,Ferrari,12.0,149.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,Ferrari,18.0,167.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,Ferrari,0.0,167.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,Ferrari,25.0,192.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,Ferrari,0.0,192.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,Ferrari,10.0,202.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,Ferrari,4.0,206.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,Ferrari,7.0,213.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,Ferrari,4.0,217.0
+9,Race,True,False,British Grand Prix,2026-07-05,Ferrari,25.0,242.0
+9,Race,True,False,British Grand Prix,2026-07-05,Ferrari,15.0,257.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,Ferrari,18.0,275.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,Ferrari,12.0,287.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,Ferrari,12.0,299.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,Ferrari,10.0,309.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,Haas F1 Team,6.0,6.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,Haas F1 Team,0.0,6.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,Haas F1 Team,1.0,7.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,Haas F1 Team,0.0,7.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,Haas F1 Team,10.0,17.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,Haas F1 Team,0.0,17.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,Haas F1 Team,1.0,18.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,Haas F1 Team,0.0,18.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,Haas F1 Team,0.0,18.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,Haas F1 Team,0.0,18.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,Haas F1 Team,0.0,18.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,Haas F1 Team,0.0,18.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,Haas F1 Team,0.0,18.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,Haas F1 Team,0.0,18.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,Haas F1 Team,1.0,19.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,Haas F1 Team,0.0,19.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,Haas F1 Team,2.0,21.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,Haas F1 Team,0.0,21.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,Haas F1 Team,0.0,21.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,Haas F1 Team,0.0,21.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,Haas F1 Team,0.0,21.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,Haas F1 Team,0.0,21.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,Haas F1 Team,0.0,21.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,Haas F1 Team,0.0,21.0
+9,Race,True,False,British Grand Prix,2026-07-05,Haas F1 Team,0.0,21.0
+9,Race,True,False,British Grand Prix,2026-07-05,Haas F1 Team,0.0,21.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,Haas F1 Team,0.0,21.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,Haas F1 Team,0.0,21.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,Haas F1 Team,0.0,21.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,Haas F1 Team,0.0,21.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,McLaren,10.0,10.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,McLaren,0.0,10.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,McLaren,5.0,15.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,McLaren,3.0,18.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,McLaren,0.0,18.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,McLaren,0.0,18.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,McLaren,18.0,36.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,McLaren,10.0,46.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,McLaren,8.0,54.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,McLaren,7.0,61.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,McLaren,18.0,79.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,McLaren,15.0,94.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,McLaren,7.0,101.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,McLaren,5.0,106.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,McLaren,0.0,106.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,McLaren,0.0,106.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,McLaren,10.0,116.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,McLaren,0.0,116.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,McLaren,15.0,131.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,McLaren,10.0,141.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,McLaren,12.0,153.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,McLaren,6.0,159.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,McLaren,6.0,165.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,McLaren,2.0,167.0
+9,Race,True,False,British Grand Prix,2026-07-05,McLaren,12.0,179.0
+9,Race,True,False,British Grand Prix,2026-07-05,McLaren,0.0,179.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,McLaren,10.0,189.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,McLaren,6.0,195.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,McLaren,25.0,220.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,McLaren,0.0,220.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,Mercedes,25.0,25.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,Mercedes,18.0,43.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,Mercedes,8.0,51.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,Mercedes,4.0,55.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,Mercedes,25.0,80.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,Mercedes,18.0,98.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,Mercedes,25.0,123.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,Mercedes,12.0,135.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,Mercedes,5.0,140.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,Mercedes,3.0,143.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,Mercedes,25.0,168.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,Mercedes,12.0,180.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,Mercedes,8.0,188.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,Mercedes,6.0,194.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,Mercedes,25.0,219.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,Mercedes,0.0,219.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,Mercedes,25.0,244.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,Mercedes,0.0,244.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,Mercedes,18.0,262.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,Mercedes,0.0,262.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,Mercedes,25.0,287.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,Mercedes,15.0,302.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,Mercedes,8.0,310.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,Mercedes,5.0,315.0
+9,Race,True,False,British Grand Prix,2026-07-05,Mercedes,18.0,333.0
+9,Race,True,False,British Grand Prix,2026-07-05,Mercedes,0.0,333.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,Mercedes,25.0,358.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,Mercedes,0.0,358.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,Mercedes,15.0,373.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,Mercedes,6.0,379.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,RB F1 Team,4.0,4.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,RB F1 Team,0.0,4.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,RB F1 Team,2.0,6.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,RB F1 Team,0.0,6.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,RB F1 Team,6.0,12.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,RB F1 Team,0.0,12.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,RB F1 Team,2.0,14.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,RB F1 Team,0.0,14.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,RB F1 Team,0.0,14.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,RB F1 Team,0.0,14.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,RB F1 Team,0.0,14.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,RB F1 Team,0.0,14.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,RB F1 Team,1.0,15.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,RB F1 Team,0.0,15.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,RB F1 Team,6.0,21.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,RB F1 Team,0.0,21.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,RB F1 Team,8.0,29.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,RB F1 Team,6.0,35.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,RB F1 Team,2.0,37.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,RB F1 Team,1.0,38.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,RB F1 Team,2.0,40.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,RB F1 Team,1.0,41.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,RB F1 Team,1.0,42.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,RB F1 Team,0.0,42.0
+9,Race,True,False,British Grand Prix,2026-07-05,RB F1 Team,8.0,50.0
+9,Race,True,False,British Grand Prix,2026-07-05,RB F1 Team,6.0,56.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,RB F1 Team,2.0,58.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,RB F1 Team,0.0,58.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,RB F1 Team,4.0,62.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,RB F1 Team,1.0,63.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,Red Bull,8.0,8.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,Red Bull,0.0,8.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,Red Bull,0.0,8.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,Red Bull,0.0,8.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,Red Bull,4.0,12.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,Red Bull,0.0,12.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,Red Bull,4.0,16.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,Red Bull,0.0,16.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,Red Bull,4.0,20.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,Red Bull,0.0,20.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,Red Bull,10.0,30.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,Red Bull,0.0,30.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,Red Bull,2.0,32.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,Red Bull,0.0,32.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,Red Bull,15.0,47.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,Red Bull,10.0,57.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,Red Bull,12.0,69.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,Red Bull,0.0,69.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,Red Bull,12.0,81.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,Red Bull,8.0,89.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,Red Bull,18.0,107.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,Red Bull,8.0,115.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,Red Bull,3.0,118.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,Red Bull,0.0,118.0
+9,Race,True,False,British Grand Prix,2026-07-05,Red Bull,10.0,128.0
+9,Race,True,False,British Grand Prix,2026-07-05,Red Bull,0.0,128.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,Red Bull,15.0,143.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,Red Bull,8.0,151.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,Red Bull,18.0,169.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,Red Bull,8.0,177.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,Williams,0.0,0.0
+1,Race,True,False,Australian Grand Prix,2026-03-08,Williams,0.0,0.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,Williams,0.0,0.0
+2,Sprint,False,True,Chinese Grand Prix,2026-03-15,Williams,0.0,0.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,Williams,2.0,2.0
+2,Race,True,False,Chinese Grand Prix,2026-03-15,Williams,0.0,2.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,Williams,0.0,2.0
+3,Race,True,False,Japanese Grand Prix,2026-03-29,Williams,0.0,2.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,Williams,0.0,2.0
+4,Sprint,False,True,Miami Grand Prix,2026-05-03,Williams,0.0,2.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,Williams,2.0,4.0
+4,Race,True,False,Miami Grand Prix,2026-05-03,Williams,1.0,5.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,Williams,0.0,5.0
+5,Sprint,False,True,Canadian Grand Prix,2026-05-24,Williams,0.0,5.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,Williams,2.0,7.0
+5,Race,True,False,Canadian Grand Prix,2026-05-24,Williams,0.0,7.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,Williams,4.0,11.0
+6,Race,True,False,Monaco Grand Prix,2026-06-07,Williams,0.0,11.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,Williams,0.0,11.0
+7,Race,True,False,Barcelona-Catalunya Grand Prix,2026-06-14,Williams,0.0,11.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,Williams,0.0,11.0
+8,Race,True,False,Austrian Grand Prix,2026-06-28,Williams,0.0,11.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,Williams,0.0,11.0
+9,Sprint,False,True,British Grand Prix,2026-07-05,Williams,0.0,11.0
+9,Race,True,False,British Grand Prix,2026-07-05,Williams,0.0,11.0
+9,Race,True,False,British Grand Prix,2026-07-05,Williams,0.0,11.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,Williams,0.0,11.0
+10,Race,True,False,Belgian Grand Prix,2026-07-19,Williams,0.0,11.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,Williams,0.0,11.0
+11,Race,True,False,Hungarian Grand Prix,2026-07-26,Williams,0.0,11.0

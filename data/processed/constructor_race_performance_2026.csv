@@ -109,3 +109,14 @@ round,race_name,date,constructor_name,race_points,best_finish,worst_finish,drive
 10,Belgian Grand Prix,2026-07-19,Cadillac,0.0,18,21,2,"+1 Lap, Suspension"
 10,Belgian Grand Prix,2026-07-19,Haas F1 Team,0.0,14,17,2,Finished
 10,Belgian Grand Prix,2026-07-19,Williams,0.0,15,16,2,Finished
+11,Hungarian Grand Prix,2026-07-26,Red Bull,26.0,2,6,2,Finished
+11,Hungarian Grand Prix,2026-07-26,McLaren,25.0,1,20,2,"Finished, Gearbox"
+11,Hungarian Grand Prix,2026-07-26,Ferrari,22.0,4,5,2,Finished
+11,Hungarian Grand Prix,2026-07-26,Mercedes,21.0,3,7,2,Finished
+11,Hungarian Grand Prix,2026-07-26,RB F1 Team,5.0,8,10,2,+1 Lap
+11,Hungarian Grand Prix,2026-07-26,Audi,2.0,9,11,2,+1 Lap
+11,Hungarian Grand Prix,2026-07-26,Alpine F1 Team,0.0,12,15,2,"+1 Lap, +2 Laps"
+11,Hungarian Grand Prix,2026-07-26,Aston Martin,0.0,13,14,2,+1 Lap
+11,Hungarian Grand Prix,2026-07-26,Cadillac,0.0,21,22,2,"Brakes, Suspension"
+11,Hungarian Grand Prix,2026-07-26,Haas F1 Team,0.0,16,19,2,+2 Laps
+11,Hungarian Grand Prix,2026-07-26,Williams,0.0,17,18,2,+2 Laps

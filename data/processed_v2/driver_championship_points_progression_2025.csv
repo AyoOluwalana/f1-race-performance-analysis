@@ -1,0 +1,600 @@
+round,session,is_race,is_sprint,race_name,date,driver_name,constructor_name,points,cumulative_points
+1,Race,True,False,Australian Grand Prix,2025-03-16,Alexander Albon,Williams,10.0,10.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Alexander Albon,Williams,0.0,10.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Alexander Albon,Williams,6.0,16.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Alexander Albon,Williams,2.0,18.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Alexander Albon,Williams,0.0,18.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Alexander Albon,Williams,2.0,20.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Alexander Albon,Williams,0.0,20.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Alexander Albon,Williams,10.0,30.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Alexander Albon,Williams,10.0,40.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Alexander Albon,Williams,2.0,42.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,Alexander Albon,Williams,0.0,42.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Alexander Albon,Williams,0.0,42.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Alexander Albon,Williams,0.0,42.0
+12,Race,True,False,British Grand Prix,2025-07-06,Alexander Albon,Williams,4.0,46.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Alexander Albon,Williams,0.0,46.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Alexander Albon,Williams,8.0,54.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Alexander Albon,Williams,0.0,54.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Alexander Albon,Williams,10.0,64.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Alexander Albon,Williams,6.0,70.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Alexander Albon,Williams,0.0,70.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Alexander Albon,Williams,0.0,70.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Alexander Albon,Williams,3.0,73.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Alexander Albon,Williams,0.0,73.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Alexander Albon,Williams,0.0,73.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Alexander Albon,Williams,0.0,73.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Alexander Albon,Williams,0.0,73.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Alexander Albon,Williams,0.0,73.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Alexander Albon,Williams,0.0,73.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Alexander Albon,Williams,0.0,73.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Alexander Albon,Williams,0.0,73.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,Andrea Kimi Antonelli,Mercedes,12.0,12.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Andrea Kimi Antonelli,Mercedes,2.0,14.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Andrea Kimi Antonelli,Mercedes,8.0,22.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Andrea Kimi Antonelli,Mercedes,8.0,30.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Andrea Kimi Antonelli,Mercedes,0.0,30.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Andrea Kimi Antonelli,Mercedes,8.0,38.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Andrea Kimi Antonelli,Mercedes,2.0,40.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Andrea Kimi Antonelli,Mercedes,8.0,48.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Andrea Kimi Antonelli,Mercedes,0.0,48.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Andrea Kimi Antonelli,Mercedes,0.0,48.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,Andrea Kimi Antonelli,Mercedes,0.0,48.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Andrea Kimi Antonelli,Mercedes,15.0,63.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Andrea Kimi Antonelli,Mercedes,0.0,63.0
+12,Race,True,False,British Grand Prix,2025-07-06,Andrea Kimi Antonelli,Mercedes,0.0,63.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Andrea Kimi Antonelli,Mercedes,0.0,63.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Andrea Kimi Antonelli,Mercedes,0.0,63.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Andrea Kimi Antonelli,Mercedes,1.0,64.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Andrea Kimi Antonelli,Mercedes,0.0,64.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Andrea Kimi Antonelli,Mercedes,2.0,66.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Andrea Kimi Antonelli,Mercedes,12.0,78.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Andrea Kimi Antonelli,Mercedes,10.0,88.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Andrea Kimi Antonelli,Mercedes,1.0,89.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Andrea Kimi Antonelli,Mercedes,0.0,89.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Andrea Kimi Antonelli,Mercedes,8.0,97.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Andrea Kimi Antonelli,Mercedes,7.0,104.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Andrea Kimi Antonelli,Mercedes,18.0,122.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Andrea Kimi Antonelli,Mercedes,15.0,137.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Andrea Kimi Antonelli,Mercedes,3.0,140.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Andrea Kimi Antonelli,Mercedes,10.0,150.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Andrea Kimi Antonelli,Mercedes,0.0,150.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,Carlos Sainz,Williams,0.0,0.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Carlos Sainz,Williams,0.0,0.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Carlos Sainz,Williams,1.0,1.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Carlos Sainz,Williams,0.0,1.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Carlos Sainz,Williams,0.0,1.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Carlos Sainz,Williams,4.0,5.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Carlos Sainz,Williams,0.0,5.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Carlos Sainz,Williams,2.0,7.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Carlos Sainz,Williams,4.0,11.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Carlos Sainz,Williams,1.0,12.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,Carlos Sainz,Williams,0.0,12.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Carlos Sainz,Williams,1.0,13.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Carlos Sainz,Williams,0.0,13.0
+12,Race,True,False,British Grand Prix,2025-07-06,Carlos Sainz,Williams,0.0,13.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Carlos Sainz,Williams,3.0,16.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Carlos Sainz,Williams,0.0,16.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Carlos Sainz,Williams,0.0,16.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Carlos Sainz,Williams,0.0,16.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Carlos Sainz,Williams,0.0,16.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Carlos Sainz,Williams,15.0,31.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Carlos Sainz,Williams,1.0,32.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Carlos Sainz,Williams,6.0,38.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Carlos Sainz,Williams,0.0,38.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Carlos Sainz,Williams,0.0,38.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Carlos Sainz,Williams,0.0,38.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Carlos Sainz,Williams,0.0,38.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Carlos Sainz,Williams,10.0,48.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Carlos Sainz,Williams,1.0,49.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Carlos Sainz,Williams,15.0,64.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Carlos Sainz,Williams,0.0,64.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,Charles Leclerc,Ferrari,4.0,4.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Charles Leclerc,Ferrari,4.0,8.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Charles Leclerc,Ferrari,0.0,8.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Charles Leclerc,Ferrari,12.0,20.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Charles Leclerc,Ferrari,12.0,32.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Charles Leclerc,Ferrari,15.0,47.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Charles Leclerc,Ferrari,0.0,47.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Charles Leclerc,Ferrari,6.0,53.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Charles Leclerc,Ferrari,8.0,61.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Charles Leclerc,Ferrari,18.0,79.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,Charles Leclerc,Ferrari,15.0,94.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Charles Leclerc,Ferrari,10.0,104.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Charles Leclerc,Ferrari,15.0,119.0
+12,Race,True,False,British Grand Prix,2025-07-06,Charles Leclerc,Ferrari,0.0,119.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Charles Leclerc,Ferrari,5.0,124.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Charles Leclerc,Ferrari,15.0,139.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Charles Leclerc,Ferrari,12.0,151.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Charles Leclerc,Ferrari,0.0,151.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Charles Leclerc,Ferrari,12.0,163.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Charles Leclerc,Ferrari,2.0,165.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Charles Leclerc,Ferrari,8.0,173.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Charles Leclerc,Ferrari,4.0,177.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Charles Leclerc,Ferrari,15.0,192.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Charles Leclerc,Ferrari,18.0,210.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Charles Leclerc,Ferrari,4.0,214.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Charles Leclerc,Ferrari,0.0,214.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Charles Leclerc,Ferrari,12.0,226.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Charles Leclerc,Ferrari,0.0,226.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Charles Leclerc,Ferrari,4.0,230.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Charles Leclerc,Ferrari,12.0,242.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,Esteban Ocon,Haas F1 Team,0.0,0.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Esteban Ocon,Haas F1 Team,0.0,0.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Esteban Ocon,Haas F1 Team,10.0,10.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Esteban Ocon,Haas F1 Team,0.0,10.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Esteban Ocon,Haas F1 Team,4.0,14.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Esteban Ocon,Haas F1 Team,0.0,14.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Esteban Ocon,Haas F1 Team,0.0,14.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Esteban Ocon,Haas F1 Team,0.0,14.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Esteban Ocon,Haas F1 Team,0.0,14.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Esteban Ocon,Haas F1 Team,6.0,20.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,Esteban Ocon,Haas F1 Team,0.0,20.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Esteban Ocon,Haas F1 Team,2.0,22.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Esteban Ocon,Haas F1 Team,1.0,23.0
+12,Race,True,False,British Grand Prix,2025-07-06,Esteban Ocon,Haas F1 Team,0.0,23.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Esteban Ocon,Haas F1 Team,4.0,27.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Esteban Ocon,Haas F1 Team,0.0,27.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Esteban Ocon,Haas F1 Team,0.0,27.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Esteban Ocon,Haas F1 Team,1.0,28.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Esteban Ocon,Haas F1 Team,0.0,28.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Esteban Ocon,Haas F1 Team,0.0,28.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Esteban Ocon,Haas F1 Team,0.0,28.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Esteban Ocon,Haas F1 Team,0.0,28.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Esteban Ocon,Haas F1 Team,0.0,28.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Esteban Ocon,Haas F1 Team,2.0,30.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Esteban Ocon,Haas F1 Team,0.0,30.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Esteban Ocon,Haas F1 Team,0.0,30.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Esteban Ocon,Haas F1 Team,2.0,32.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Esteban Ocon,Haas F1 Team,0.0,32.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Esteban Ocon,Haas F1 Team,0.0,32.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Esteban Ocon,Haas F1 Team,6.0,38.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,Fernando Alonso,Aston Martin,0.0,0.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Fernando Alonso,Aston Martin,0.0,0.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Fernando Alonso,Aston Martin,0.0,0.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Fernando Alonso,Aston Martin,0.0,0.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Fernando Alonso,Aston Martin,0.0,0.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Fernando Alonso,Aston Martin,0.0,0.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Fernando Alonso,Aston Martin,0.0,0.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Fernando Alonso,Aston Martin,0.0,0.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Fernando Alonso,Aston Martin,0.0,0.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Fernando Alonso,Aston Martin,0.0,0.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,Fernando Alonso,Aston Martin,2.0,2.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Fernando Alonso,Aston Martin,6.0,8.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Fernando Alonso,Aston Martin,6.0,14.0
+12,Race,True,False,British Grand Prix,2025-07-06,Fernando Alonso,Aston Martin,2.0,16.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Fernando Alonso,Aston Martin,0.0,16.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Fernando Alonso,Aston Martin,0.0,16.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Fernando Alonso,Aston Martin,10.0,26.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Fernando Alonso,Aston Martin,4.0,30.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Fernando Alonso,Aston Martin,0.0,30.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Fernando Alonso,Aston Martin,0.0,30.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Fernando Alonso,Aston Martin,6.0,36.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Fernando Alonso,Aston Martin,0.0,36.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Fernando Alonso,Aston Martin,1.0,37.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Fernando Alonso,Aston Martin,0.0,37.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Fernando Alonso,Aston Martin,3.0,40.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Fernando Alonso,Aston Martin,0.0,40.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Fernando Alonso,Aston Martin,0.0,40.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Fernando Alonso,Aston Martin,2.0,42.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Fernando Alonso,Aston Martin,6.0,48.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Fernando Alonso,Aston Martin,8.0,56.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Franco Colapinto,Alpine F1 Team,0.0,0.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Franco Colapinto,Alpine F1 Team,0.0,0.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,Franco Colapinto,Alpine F1 Team,0.0,0.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Franco Colapinto,Alpine F1 Team,0.0,0.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Franco Colapinto,Alpine F1 Team,0.0,0.0
+12,Race,True,False,British Grand Prix,2025-07-06,Franco Colapinto,Alpine F1 Team,0.0,0.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Franco Colapinto,Alpine F1 Team,0.0,0.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Franco Colapinto,Alpine F1 Team,0.0,0.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Franco Colapinto,Alpine F1 Team,0.0,0.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Franco Colapinto,Alpine F1 Team,0.0,0.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Franco Colapinto,Alpine F1 Team,0.0,0.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Franco Colapinto,Alpine F1 Team,0.0,0.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Franco Colapinto,Alpine F1 Team,0.0,0.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Franco Colapinto,Alpine F1 Team,0.0,0.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Franco Colapinto,Alpine F1 Team,0.0,0.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Franco Colapinto,Alpine F1 Team,0.0,0.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Franco Colapinto,Alpine F1 Team,0.0,0.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Franco Colapinto,Alpine F1 Team,0.0,0.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Franco Colapinto,Alpine F1 Team,0.0,0.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Franco Colapinto,Alpine F1 Team,0.0,0.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Franco Colapinto,Alpine F1 Team,0.0,0.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Franco Colapinto,Alpine F1 Team,0.0,0.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,Gabriel Bortoleto,Sauber,0.0,0.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Gabriel Bortoleto,Sauber,0.0,0.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Gabriel Bortoleto,Sauber,0.0,0.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Gabriel Bortoleto,Sauber,0.0,0.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Gabriel Bortoleto,Sauber,0.0,0.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Gabriel Bortoleto,Sauber,0.0,0.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Gabriel Bortoleto,Sauber,0.0,0.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Gabriel Bortoleto,Sauber,0.0,0.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Gabriel Bortoleto,Sauber,0.0,0.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Gabriel Bortoleto,Sauber,0.0,0.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,Gabriel Bortoleto,Sauber,0.0,0.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Gabriel Bortoleto,Sauber,0.0,0.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Gabriel Bortoleto,Sauber,4.0,4.0
+12,Race,True,False,British Grand Prix,2025-07-06,Gabriel Bortoleto,Sauber,0.0,4.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Gabriel Bortoleto,Sauber,0.0,4.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Gabriel Bortoleto,Sauber,2.0,6.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Gabriel Bortoleto,Sauber,8.0,14.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Gabriel Bortoleto,Sauber,0.0,14.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Gabriel Bortoleto,Sauber,4.0,18.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Gabriel Bortoleto,Sauber,0.0,18.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Gabriel Bortoleto,Sauber,0.0,18.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Gabriel Bortoleto,Sauber,0.0,18.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Gabriel Bortoleto,Sauber,0.0,18.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Gabriel Bortoleto,Sauber,1.0,19.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Gabriel Bortoleto,Sauber,0.0,19.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Gabriel Bortoleto,Sauber,0.0,19.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Gabriel Bortoleto,Sauber,0.0,19.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Gabriel Bortoleto,Sauber,0.0,19.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Gabriel Bortoleto,Sauber,0.0,19.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Gabriel Bortoleto,Sauber,0.0,19.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,George Russell,Mercedes,15.0,15.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,George Russell,Mercedes,5.0,20.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,George Russell,Mercedes,15.0,35.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,George Russell,Mercedes,10.0,45.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,George Russell,Mercedes,18.0,63.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,George Russell,Mercedes,10.0,73.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,George Russell,Mercedes,5.0,78.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,George Russell,Mercedes,15.0,93.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,George Russell,Mercedes,6.0,99.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,George Russell,Mercedes,0.0,99.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,George Russell,Mercedes,12.0,111.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,George Russell,Mercedes,25.0,136.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,George Russell,Mercedes,10.0,146.0
+12,Race,True,False,British Grand Prix,2025-07-06,George Russell,Mercedes,1.0,147.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,George Russell,Mercedes,0.0,147.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,George Russell,Mercedes,10.0,157.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,George Russell,Mercedes,15.0,172.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,George Russell,Mercedes,12.0,184.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,George Russell,Mercedes,10.0,194.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,George Russell,Mercedes,18.0,212.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,George Russell,Mercedes,25.0,237.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,George Russell,Mercedes,7.0,244.0
+19,Race,True,False,United States Grand Prix,2025-10-19,George Russell,Mercedes,8.0,252.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,George Russell,Mercedes,6.0,258.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,George Russell,Mercedes,6.0,264.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,George Russell,Mercedes,12.0,276.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,George Russell,Mercedes,18.0,294.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,George Russell,Mercedes,7.0,301.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,George Russell,Mercedes,8.0,309.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,George Russell,Mercedes,10.0,319.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,Isack Hadjar,RB F1 Team,0.0,0.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Isack Hadjar,RB F1 Team,0.0,0.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Isack Hadjar,RB F1 Team,0.0,0.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Isack Hadjar,RB F1 Team,4.0,4.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Isack Hadjar,RB F1 Team,0.0,4.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Isack Hadjar,RB F1 Team,1.0,5.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Isack Hadjar,RB F1 Team,0.0,5.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Isack Hadjar,RB F1 Team,0.0,5.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Isack Hadjar,RB F1 Team,2.0,7.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Isack Hadjar,RB F1 Team,8.0,15.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,Isack Hadjar,RB F1 Team,6.0,21.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Isack Hadjar,RB F1 Team,0.0,21.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Isack Hadjar,RB F1 Team,0.0,21.0
+12,Race,True,False,British Grand Prix,2025-07-06,Isack Hadjar,RB F1 Team,0.0,21.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Isack Hadjar,RB F1 Team,1.0,22.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Isack Hadjar,RB F1 Team,0.0,22.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Isack Hadjar,RB F1 Team,0.0,22.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Isack Hadjar,RB F1 Team,15.0,37.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Isack Hadjar,RB F1 Team,1.0,38.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Isack Hadjar,RB F1 Team,1.0,39.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Isack Hadjar,RB F1 Team,0.0,39.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Isack Hadjar,RB F1 Team,0.0,39.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Isack Hadjar,RB F1 Team,0.0,39.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Isack Hadjar,RB F1 Team,0.0,39.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Isack Hadjar,RB F1 Team,0.0,39.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Isack Hadjar,RB F1 Team,4.0,43.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Isack Hadjar,RB F1 Team,8.0,51.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Isack Hadjar,RB F1 Team,0.0,51.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Isack Hadjar,RB F1 Team,0.0,51.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Isack Hadjar,RB F1 Team,0.0,51.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,Jack Doohan,Alpine F1 Team,0.0,0.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Jack Doohan,Alpine F1 Team,0.0,0.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Jack Doohan,Alpine F1 Team,0.0,0.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Jack Doohan,Alpine F1 Team,0.0,0.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Jack Doohan,Alpine F1 Team,0.0,0.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Jack Doohan,Alpine F1 Team,0.0,0.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Jack Doohan,Alpine F1 Team,0.0,0.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Jack Doohan,Alpine F1 Team,0.0,0.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,Lance Stroll,Aston Martin,8.0,8.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Lance Stroll,Aston Martin,0.0,8.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Lance Stroll,Aston Martin,2.0,10.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Lance Stroll,Aston Martin,0.0,10.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Lance Stroll,Aston Martin,0.0,10.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Lance Stroll,Aston Martin,0.0,10.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Lance Stroll,Aston Martin,4.0,14.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Lance Stroll,Aston Martin,0.0,14.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Lance Stroll,Aston Martin,0.0,14.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Lance Stroll,Aston Martin,0.0,14.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Lance Stroll,Aston Martin,0.0,14.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Lance Stroll,Aston Martin,0.0,14.0
+12,Race,True,False,British Grand Prix,2025-07-06,Lance Stroll,Aston Martin,6.0,20.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Lance Stroll,Aston Martin,0.0,20.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Lance Stroll,Aston Martin,0.0,20.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Lance Stroll,Aston Martin,6.0,26.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Lance Stroll,Aston Martin,6.0,32.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Lance Stroll,Aston Martin,0.0,32.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Lance Stroll,Aston Martin,0.0,32.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Lance Stroll,Aston Martin,0.0,32.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Lance Stroll,Aston Martin,0.0,32.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Lance Stroll,Aston Martin,0.0,32.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Lance Stroll,Aston Martin,0.0,32.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Lance Stroll,Aston Martin,0.0,32.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Lance Stroll,Aston Martin,0.0,32.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Lance Stroll,Aston Martin,0.0,32.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Lance Stroll,Aston Martin,0.0,32.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Lance Stroll,Aston Martin,0.0,32.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Lance Stroll,Aston Martin,1.0,33.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,Lando Norris,McLaren,25.0,25.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Lando Norris,McLaren,1.0,26.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Lando Norris,McLaren,18.0,44.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Lando Norris,McLaren,18.0,62.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Lando Norris,McLaren,15.0,77.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Lando Norris,McLaren,12.0,89.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Lando Norris,McLaren,8.0,97.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Lando Norris,McLaren,18.0,115.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Lando Norris,McLaren,18.0,133.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Lando Norris,McLaren,25.0,158.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,Lando Norris,McLaren,18.0,176.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Lando Norris,McLaren,0.0,176.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Lando Norris,McLaren,25.0,201.0
+12,Race,True,False,British Grand Prix,2025-07-06,Lando Norris,McLaren,25.0,226.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Lando Norris,McLaren,6.0,232.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Lando Norris,McLaren,18.0,250.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Lando Norris,McLaren,25.0,275.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Lando Norris,McLaren,0.0,275.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Lando Norris,McLaren,18.0,293.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Lando Norris,McLaren,6.0,299.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Lando Norris,McLaren,15.0,314.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Lando Norris,McLaren,0.0,314.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Lando Norris,McLaren,18.0,332.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Lando Norris,McLaren,25.0,357.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Lando Norris,McLaren,8.0,365.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Lando Norris,McLaren,25.0,390.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Lando Norris,McLaren,0.0,390.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Lando Norris,McLaren,6.0,396.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Lando Norris,McLaren,12.0,408.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Lando Norris,McLaren,15.0,423.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,Lewis Hamilton,Ferrari,1.0,1.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Lewis Hamilton,Ferrari,8.0,9.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Lewis Hamilton,Ferrari,0.0,9.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Lewis Hamilton,Ferrari,6.0,15.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Lewis Hamilton,Ferrari,10.0,25.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Lewis Hamilton,Ferrari,6.0,31.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Lewis Hamilton,Ferrari,6.0,37.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Lewis Hamilton,Ferrari,4.0,41.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Lewis Hamilton,Ferrari,12.0,53.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Lewis Hamilton,Ferrari,10.0,63.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,Lewis Hamilton,Ferrari,8.0,71.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Lewis Hamilton,Ferrari,8.0,79.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Lewis Hamilton,Ferrari,12.0,91.0
+12,Race,True,False,British Grand Prix,2025-07-06,Lewis Hamilton,Ferrari,12.0,103.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Lewis Hamilton,Ferrari,0.0,103.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Lewis Hamilton,Ferrari,6.0,109.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Lewis Hamilton,Ferrari,0.0,109.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Lewis Hamilton,Ferrari,0.0,109.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Lewis Hamilton,Ferrari,8.0,117.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Lewis Hamilton,Ferrari,4.0,121.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Lewis Hamilton,Ferrari,4.0,125.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Lewis Hamilton,Ferrari,5.0,130.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Lewis Hamilton,Ferrari,12.0,142.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Lewis Hamilton,Ferrari,4.0,146.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Lewis Hamilton,Ferrari,2.0,148.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Lewis Hamilton,Ferrari,0.0,148.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Lewis Hamilton,Ferrari,4.0,152.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Lewis Hamilton,Ferrari,0.0,152.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Lewis Hamilton,Ferrari,0.0,152.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Lewis Hamilton,Ferrari,4.0,156.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,Liam Lawson,Red Bull,0.0,0.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Liam Lawson,Red Bull,0.0,0.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Liam Lawson,Red Bull,0.0,0.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Liam Lawson,RB F1 Team,0.0,0.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Liam Lawson,RB F1 Team,0.0,0.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Liam Lawson,RB F1 Team,0.0,0.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Liam Lawson,RB F1 Team,0.0,0.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Liam Lawson,RB F1 Team,0.0,0.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Liam Lawson,RB F1 Team,0.0,0.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Liam Lawson,RB F1 Team,4.0,4.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,Liam Lawson,RB F1 Team,0.0,4.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Liam Lawson,RB F1 Team,0.0,4.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Liam Lawson,RB F1 Team,8.0,12.0
+12,Race,True,False,British Grand Prix,2025-07-06,Liam Lawson,RB F1 Team,0.0,12.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Liam Lawson,RB F1 Team,0.0,12.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Liam Lawson,RB F1 Team,4.0,16.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Liam Lawson,RB F1 Team,4.0,20.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Liam Lawson,RB F1 Team,0.0,20.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Liam Lawson,RB F1 Team,0.0,20.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Liam Lawson,RB F1 Team,10.0,30.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Liam Lawson,RB F1 Team,0.0,30.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Liam Lawson,RB F1 Team,0.0,30.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Liam Lawson,RB F1 Team,0.0,30.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Liam Lawson,RB F1 Team,0.0,30.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Liam Lawson,RB F1 Team,0.0,30.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Liam Lawson,RB F1 Team,6.0,36.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Liam Lawson,RB F1 Team,0.0,36.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Liam Lawson,RB F1 Team,0.0,36.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Liam Lawson,RB F1 Team,2.0,38.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Liam Lawson,RB F1 Team,0.0,38.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,Max Verstappen,Red Bull,18.0,18.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Max Verstappen,Red Bull,6.0,24.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Max Verstappen,Red Bull,12.0,36.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Max Verstappen,Red Bull,25.0,61.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Max Verstappen,Red Bull,8.0,69.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Max Verstappen,Red Bull,18.0,87.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Max Verstappen,Red Bull,0.0,87.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Max Verstappen,Red Bull,12.0,99.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Max Verstappen,Red Bull,25.0,124.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Max Verstappen,Red Bull,12.0,136.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,Max Verstappen,Red Bull,1.0,137.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Max Verstappen,Red Bull,18.0,155.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Max Verstappen,Red Bull,0.0,155.0
+12,Race,True,False,British Grand Prix,2025-07-06,Max Verstappen,Red Bull,10.0,165.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Max Verstappen,Red Bull,8.0,173.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Max Verstappen,Red Bull,12.0,185.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Max Verstappen,Red Bull,2.0,187.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Max Verstappen,Red Bull,18.0,205.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Max Verstappen,Red Bull,25.0,230.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Max Verstappen,Red Bull,25.0,255.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Max Verstappen,Red Bull,18.0,273.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Max Verstappen,Red Bull,8.0,281.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Max Verstappen,Red Bull,25.0,306.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Max Verstappen,Red Bull,15.0,321.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Max Verstappen,Red Bull,5.0,326.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Max Verstappen,Red Bull,15.0,341.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Max Verstappen,Red Bull,25.0,366.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Max Verstappen,Red Bull,5.0,371.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Max Verstappen,Red Bull,25.0,396.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Max Verstappen,Red Bull,25.0,421.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,Nico Hülkenberg,Sauber,6.0,6.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Nico Hülkenberg,Sauber,0.0,6.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Nico Hülkenberg,Sauber,0.0,6.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Nico Hülkenberg,Sauber,0.0,6.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Nico Hülkenberg,Sauber,0.0,6.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Nico Hülkenberg,Sauber,0.0,6.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Nico Hülkenberg,Sauber,0.0,6.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Nico Hülkenberg,Sauber,0.0,6.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Nico Hülkenberg,Sauber,0.0,6.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Nico Hülkenberg,Sauber,0.0,6.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,Nico Hülkenberg,Sauber,10.0,16.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Nico Hülkenberg,Sauber,4.0,20.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Nico Hülkenberg,Sauber,2.0,22.0
+12,Race,True,False,British Grand Prix,2025-07-06,Nico Hülkenberg,Sauber,15.0,37.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Nico Hülkenberg,Sauber,0.0,37.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Nico Hülkenberg,Sauber,0.0,37.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Nico Hülkenberg,Sauber,0.0,37.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Nico Hülkenberg,Sauber,0.0,37.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Nico Hülkenberg,Sauber,0.0,37.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Nico Hülkenberg,Sauber,0.0,37.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Nico Hülkenberg,Sauber,0.0,37.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Nico Hülkenberg,Sauber,0.0,37.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Nico Hülkenberg,Sauber,4.0,41.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Nico Hülkenberg,Sauber,0.0,41.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Nico Hülkenberg,Sauber,0.0,41.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Nico Hülkenberg,Sauber,2.0,43.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Nico Hülkenberg,Sauber,6.0,49.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Nico Hülkenberg,Sauber,0.0,49.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Nico Hülkenberg,Sauber,0.0,49.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Nico Hülkenberg,Sauber,2.0,51.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,Oliver Bearman,Haas F1 Team,0.0,0.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Oliver Bearman,Haas F1 Team,0.0,0.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Oliver Bearman,Haas F1 Team,4.0,4.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Oliver Bearman,Haas F1 Team,1.0,5.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Oliver Bearman,Haas F1 Team,1.0,6.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Oliver Bearman,Haas F1 Team,0.0,6.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Oliver Bearman,Haas F1 Team,0.0,6.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Oliver Bearman,Haas F1 Team,0.0,6.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Oliver Bearman,Haas F1 Team,0.0,6.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Oliver Bearman,Haas F1 Team,0.0,6.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,Oliver Bearman,Haas F1 Team,0.0,6.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Oliver Bearman,Haas F1 Team,0.0,6.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Oliver Bearman,Haas F1 Team,0.0,6.0
+12,Race,True,False,British Grand Prix,2025-07-06,Oliver Bearman,Haas F1 Team,0.0,6.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Oliver Bearman,Haas F1 Team,2.0,8.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Oliver Bearman,Haas F1 Team,0.0,8.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Oliver Bearman,Haas F1 Team,0.0,8.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Oliver Bearman,Haas F1 Team,8.0,16.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Oliver Bearman,Haas F1 Team,0.0,16.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Oliver Bearman,Haas F1 Team,0.0,16.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Oliver Bearman,Haas F1 Team,2.0,18.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Oliver Bearman,Haas F1 Team,0.0,18.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Oliver Bearman,Haas F1 Team,2.0,20.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Oliver Bearman,Haas F1 Team,12.0,32.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Oliver Bearman,Haas F1 Team,0.0,32.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Oliver Bearman,Haas F1 Team,8.0,40.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Oliver Bearman,Haas F1 Team,1.0,41.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Oliver Bearman,Haas F1 Team,0.0,41.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Oliver Bearman,Haas F1 Team,0.0,41.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Oliver Bearman,Haas F1 Team,0.0,41.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,Oscar Piastri,McLaren,2.0,2.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Oscar Piastri,McLaren,7.0,9.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Oscar Piastri,McLaren,25.0,34.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Oscar Piastri,McLaren,15.0,49.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Oscar Piastri,McLaren,25.0,74.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Oscar Piastri,McLaren,25.0,99.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Oscar Piastri,McLaren,7.0,106.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Oscar Piastri,McLaren,25.0,131.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Oscar Piastri,McLaren,15.0,146.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Oscar Piastri,McLaren,15.0,161.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,Oscar Piastri,McLaren,25.0,186.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Oscar Piastri,McLaren,12.0,198.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Oscar Piastri,McLaren,18.0,216.0
+12,Race,True,False,British Grand Prix,2025-07-06,Oscar Piastri,McLaren,18.0,234.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Oscar Piastri,McLaren,7.0,241.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Oscar Piastri,McLaren,25.0,266.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Oscar Piastri,McLaren,18.0,284.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Oscar Piastri,McLaren,25.0,309.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Oscar Piastri,McLaren,15.0,324.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Oscar Piastri,McLaren,0.0,324.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Oscar Piastri,McLaren,12.0,336.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Oscar Piastri,McLaren,0.0,336.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Oscar Piastri,McLaren,10.0,346.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Oscar Piastri,McLaren,10.0,356.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Oscar Piastri,McLaren,0.0,356.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Oscar Piastri,McLaren,10.0,366.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Oscar Piastri,McLaren,0.0,366.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Oscar Piastri,McLaren,8.0,374.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Oscar Piastri,McLaren,18.0,392.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Oscar Piastri,McLaren,18.0,410.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,Pierre Gasly,Alpine F1 Team,0.0,0.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Pierre Gasly,Alpine F1 Team,0.0,0.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Pierre Gasly,Alpine F1 Team,0.0,0.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Pierre Gasly,Alpine F1 Team,0.0,0.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Pierre Gasly,Alpine F1 Team,6.0,6.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Pierre Gasly,Alpine F1 Team,0.0,6.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Pierre Gasly,Alpine F1 Team,1.0,7.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Pierre Gasly,Alpine F1 Team,0.0,7.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Pierre Gasly,Alpine F1 Team,0.0,7.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Pierre Gasly,Alpine F1 Team,0.0,7.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,Pierre Gasly,Alpine F1 Team,4.0,11.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Pierre Gasly,Alpine F1 Team,0.0,11.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Pierre Gasly,Alpine F1 Team,0.0,11.0
+12,Race,True,False,British Grand Prix,2025-07-06,Pierre Gasly,Alpine F1 Team,8.0,19.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Pierre Gasly,Alpine F1 Team,0.0,19.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Pierre Gasly,Alpine F1 Team,1.0,20.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Pierre Gasly,Alpine F1 Team,0.0,20.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Pierre Gasly,Alpine F1 Team,0.0,20.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Pierre Gasly,Alpine F1 Team,0.0,20.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Pierre Gasly,Alpine F1 Team,0.0,20.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Pierre Gasly,Alpine F1 Team,0.0,20.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Pierre Gasly,Alpine F1 Team,0.0,20.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Pierre Gasly,Alpine F1 Team,0.0,20.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Pierre Gasly,Alpine F1 Team,0.0,20.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Pierre Gasly,Alpine F1 Team,1.0,21.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Pierre Gasly,Alpine F1 Team,1.0,22.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Pierre Gasly,Alpine F1 Team,0.0,22.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Pierre Gasly,Alpine F1 Team,0.0,22.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Pierre Gasly,Alpine F1 Team,0.0,22.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Pierre Gasly,Alpine F1 Team,0.0,22.0
+1,Race,True,False,Australian Grand Prix,2025-03-16,Yuki Tsunoda,RB F1 Team,0.0,0.0
+2,Sprint,False,True,Chinese Grand Prix,2025-03-23,Yuki Tsunoda,RB F1 Team,3.0,3.0
+2,Race,True,False,Chinese Grand Prix,2025-03-23,Yuki Tsunoda,RB F1 Team,0.0,3.0
+3,Race,True,False,Japanese Grand Prix,2025-04-06,Yuki Tsunoda,Red Bull,0.0,3.0
+4,Race,True,False,Bahrain Grand Prix,2025-04-13,Yuki Tsunoda,Red Bull,2.0,5.0
+5,Race,True,False,Saudi Arabian Grand Prix,2025-04-20,Yuki Tsunoda,Red Bull,0.0,5.0
+6,Sprint,False,True,Miami Grand Prix,2025-05-04,Yuki Tsunoda,Red Bull,3.0,8.0
+6,Race,True,False,Miami Grand Prix,2025-05-04,Yuki Tsunoda,Red Bull,1.0,9.0
+7,Race,True,False,Emilia Romagna Grand Prix,2025-05-18,Yuki Tsunoda,Red Bull,1.0,10.0
+8,Race,True,False,Monaco Grand Prix,2025-05-25,Yuki Tsunoda,Red Bull,0.0,10.0
+9,Race,True,False,Spanish Grand Prix,2025-06-01,Yuki Tsunoda,Red Bull,0.0,10.0
+10,Race,True,False,Canadian Grand Prix,2025-06-15,Yuki Tsunoda,Red Bull,0.0,10.0
+11,Race,True,False,Austrian Grand Prix,2025-06-29,Yuki Tsunoda,Red Bull,0.0,10.0
+12,Race,True,False,British Grand Prix,2025-07-06,Yuki Tsunoda,Red Bull,0.0,10.0
+13,Sprint,False,True,Belgian Grand Prix,2025-07-27,Yuki Tsunoda,Red Bull,0.0,10.0
+13,Race,True,False,Belgian Grand Prix,2025-07-27,Yuki Tsunoda,Red Bull,0.0,10.0
+14,Race,True,False,Hungarian Grand Prix,2025-08-03,Yuki Tsunoda,Red Bull,0.0,10.0
+15,Race,True,False,Dutch Grand Prix,2025-08-31,Yuki Tsunoda,Red Bull,2.0,12.0
+16,Race,True,False,Italian Grand Prix,2025-09-07,Yuki Tsunoda,Red Bull,0.0,12.0
+17,Race,True,False,Azerbaijan Grand Prix,2025-09-21,Yuki Tsunoda,Red Bull,8.0,20.0
+18,Race,True,False,Singapore Grand Prix,2025-10-05,Yuki Tsunoda,Red Bull,0.0,20.0
+19,Sprint,False,True,United States Grand Prix,2025-10-19,Yuki Tsunoda,Red Bull,2.0,22.0
+19,Race,True,False,United States Grand Prix,2025-10-19,Yuki Tsunoda,Red Bull,6.0,28.0
+20,Race,True,False,Mexico City Grand Prix,2025-10-26,Yuki Tsunoda,Red Bull,0.0,28.0
+21,Sprint,False,True,São Paulo Grand Prix,2025-11-09,Yuki Tsunoda,Red Bull,0.0,28.0
+21,Race,True,False,São Paulo Grand Prix,2025-11-09,Yuki Tsunoda,Red Bull,0.0,28.0
+22,Race,True,False,Las Vegas Grand Prix,2025-11-23,Yuki Tsunoda,Red Bull,0.0,28.0
+23,Sprint,False,True,Qatar Grand Prix,2025-11-30,Yuki Tsunoda,Red Bull,4.0,32.0
+23,Race,True,False,Qatar Grand Prix,2025-11-30,Yuki Tsunoda,Red Bull,1.0,33.0
+24,Race,True,False,Abu Dhabi Grand Prix,2025-12-07,Yuki Tsunoda,Red Bull,0.0,33.0

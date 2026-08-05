@@ -1,0 +1,122 @@
+round,race_name,date,constructor_name,race_points,best_finish,worst_finish,drivers_classified,race_statuses
+1,Australian Grand Prix,2026-03-08,Mercedes,43.0,1,2,2,Finished
+1,Australian Grand Prix,2026-03-08,Ferrari,27.0,3,4,2,Finished
+1,Australian Grand Prix,2026-03-08,McLaren,10.0,5,21,2,"Accident, Finished"
+1,Australian Grand Prix,2026-03-08,Red Bull,8.0,6,20,2,"Engine, Finished"
+1,Australian Grand Prix,2026-03-08,Haas F1 Team,6.0,7,11,2,+1 Lap
+1,Australian Grand Prix,2026-03-08,RB F1 Team,4.0,8,13,2,+1 Lap
+1,Australian Grand Prix,2026-03-08,Audi,2.0,9,22,2,"+1 Lap, Mechanical"
+1,Australian Grand Prix,2026-03-08,Alpine F1 Team,1.0,10,14,2,"+1 Lap, +2 Laps"
+1,Australian Grand Prix,2026-03-08,Aston Martin,0.0,17,18,2,"+15 Laps, Withdrew"
+1,Australian Grand Prix,2026-03-08,Cadillac,0.0,16,19,2,"+3 Laps, Fuel system"
+1,Australian Grand Prix,2026-03-08,Williams,0.0,12,15,2,"+1 Lap, +2 Laps"
+2,Chinese Grand Prix,2026-03-15,Mercedes,43.0,1,2,2,Finished
+2,Chinese Grand Prix,2026-03-15,Ferrari,27.0,3,4,2,Finished
+2,Chinese Grand Prix,2026-03-15,Haas F1 Team,10.0,5,14,2,"+1 Lap, Finished"
+2,Chinese Grand Prix,2026-03-15,Alpine F1 Team,9.0,6,10,2,"+1 Lap, Finished"
+2,Chinese Grand Prix,2026-03-15,RB F1 Team,6.0,7,12,2,"+1 Lap, Finished"
+2,Chinese Grand Prix,2026-03-15,Red Bull,4.0,8,16,2,"Finished, Gearbox"
+2,Chinese Grand Prix,2026-03-15,Williams,2.0,9,22,2,"+1 Lap, Hydraulics"
+2,Chinese Grand Prix,2026-03-15,Aston Martin,0.0,17,18,2,"Battery, Vibration"
+2,Chinese Grand Prix,2026-03-15,Audi,0.0,11,21,2,"+1 Lap, Hydraulics"
+2,Chinese Grand Prix,2026-03-15,Cadillac,0.0,13,15,2,+1 Lap
+2,Chinese Grand Prix,2026-03-15,McLaren,0.0,19,20,2,Power Unit
+3,Japanese Grand Prix,2026-03-29,Mercedes,37.0,1,4,2,Finished
+3,Japanese Grand Prix,2026-03-29,McLaren,28.0,2,5,2,Finished
+3,Japanese Grand Prix,2026-03-29,Ferrari,23.0,3,6,2,Finished
+3,Japanese Grand Prix,2026-03-29,Alpine F1 Team,6.0,7,16,2,Finished
+3,Japanese Grand Prix,2026-03-29,Red Bull,4.0,8,12,2,Finished
+3,Japanese Grand Prix,2026-03-29,RB F1 Team,2.0,9,14,2,Finished
+3,Japanese Grand Prix,2026-03-29,Haas F1 Team,1.0,10,22,2,"Accident, Finished"
+3,Japanese Grand Prix,2026-03-29,Aston Martin,0.0,18,21,2,"+1 Lap, Water pressure"
+3,Japanese Grand Prix,2026-03-29,Audi,0.0,11,13,2,Finished
+3,Japanese Grand Prix,2026-03-29,Cadillac,0.0,17,19,2,"+1 Lap, Finished"
+3,Japanese Grand Prix,2026-03-29,Williams,0.0,15,20,2,"+2 Laps, Finished"
+4,Miami Grand Prix,2026-05-03,Mercedes,37.0,1,4,2,Finished
+4,Miami Grand Prix,2026-05-03,McLaren,33.0,2,3,2,Finished
+4,Miami Grand Prix,2026-05-03,Ferrari,14.0,6,7,2,Finished
+4,Miami Grand Prix,2026-05-03,Red Bull,10.0,5,22,2,"Accident, Finished"
+4,Miami Grand Prix,2026-05-03,Alpine F1 Team,4.0,8,21,2,"Collision, Finished"
+4,Miami Grand Prix,2026-05-03,Williams,3.0,9,10,2,Finished
+4,Miami Grand Prix,2026-05-03,Aston Martin,0.0,15,17,2,+1 Lap
+4,Miami Grand Prix,2026-05-03,Audi,0.0,12,19,2,"+1 Lap, Electrical"
+4,Miami Grand Prix,2026-05-03,Cadillac,0.0,16,18,2,"+1 Lap, +2 Laps"
+4,Miami Grand Prix,2026-05-03,Haas F1 Team,0.0,11,13,2,+1 Lap
+4,Miami Grand Prix,2026-05-03,RB F1 Team,0.0,14,20,2,"+1 Lap, Gearbox"
+5,Canadian Grand Prix,2026-05-24,Ferrari,30.0,2,4,2,Finished
+5,Canadian Grand Prix,2026-05-24,Mercedes,25.0,1,19,2,"Engine, Finished"
+5,Canadian Grand Prix,2026-05-24,Red Bull,25.0,3,5,2,"+1 Lap, Finished"
+5,Canadian Grand Prix,2026-05-24,Alpine F1 Team,12.0,6,8,2,+1 Lap
+5,Canadian Grand Prix,2026-05-24,RB F1 Team,6.0,7,22,2,"+1 Lap, Gearbox"
+5,Canadian Grand Prix,2026-05-24,Williams,2.0,9,21,2,"+1 Lap, Collision"
+5,Canadian Grand Prix,2026-05-24,Haas F1 Team,1.0,10,14,2,"+1 Lap, +2 Laps"
+5,Canadian Grand Prix,2026-05-24,Aston Martin,0.0,15,20,2,"+4 Laps, Seat"
+5,Canadian Grand Prix,2026-05-24,Audi,0.0,12,13,2,+2 Laps
+5,Canadian Grand Prix,2026-05-24,Cadillac,0.0,16,17,2,"+4 Laps, Suspension"
+5,Canadian Grand Prix,2026-05-24,McLaren,0.0,11,18,2,"+2 Laps, Gearbox"
+6,Monaco Grand Prix,2026-06-07,Mercedes,25.0,1,12,2,Finished
+6,Monaco Grand Prix,2026-06-07,Ferrari,18.0,2,17,2,"Accident, Finished"
+6,Monaco Grand Prix,2026-06-07,Alpine F1 Team,15.0,3,14,2,Finished
+6,Monaco Grand Prix,2026-06-07,RB F1 Team,14.0,6,7,2,Finished
+6,Monaco Grand Prix,2026-06-07,Red Bull,12.0,4,22,2,"Engine, Finished"
+6,Monaco Grand Prix,2026-06-07,McLaren,10.0,5,19,2,"Battery, Finished"
+6,Monaco Grand Prix,2026-06-07,Williams,4.0,8,16,2,"Collision damage, Finished"
+6,Monaco Grand Prix,2026-06-07,Haas F1 Team,2.0,9,20,2,"Finished, Mechanical"
+6,Monaco Grand Prix,2026-06-07,Aston Martin,1.0,10,18,2,"Accident, Finished"
+6,Monaco Grand Prix,2026-06-07,Audi,0.0,11,13,2,Finished
+6,Monaco Grand Prix,2026-06-07,Cadillac,0.0,15,21,2,"Brakes, Finished"
+7,Barcelona-Catalunya Grand Prix,2026-06-14,Ferrari,25.0,1,15,2,"Finished, Hydraulics"
+7,Barcelona-Catalunya Grand Prix,2026-06-14,McLaren,25.0,3,5,2,Finished
+7,Barcelona-Catalunya Grand Prix,2026-06-14,Red Bull,20.0,4,6,2,"+1 Lap, Finished"
+7,Barcelona-Catalunya Grand Prix,2026-06-14,Mercedes,18.0,2,16,2,"Electrical, Finished"
+7,Barcelona-Catalunya Grand Prix,2026-06-14,Alpine F1 Team,10.0,7,8,2,+1 Lap
+7,Barcelona-Catalunya Grand Prix,2026-06-14,RB F1 Team,3.0,9,10,2,+1 Lap
+7,Barcelona-Catalunya Grand Prix,2026-06-14,Aston Martin,0.0,19,22,2,"Battery, Gearbox"
+7,Barcelona-Catalunya Grand Prix,2026-06-14,Audi,0.0,11,20,2,"+2 Laps, Engine"
+7,Barcelona-Catalunya Grand Prix,2026-06-14,Cadillac,0.0,14,21,2,"+3 Laps, Engine"
+7,Barcelona-Catalunya Grand Prix,2026-06-14,Haas F1 Team,0.0,13,17,2,"+2 Laps, Engine"
+7,Barcelona-Catalunya Grand Prix,2026-06-14,Williams,0.0,12,18,2,"+11 Laps, +2 Laps"
+8,Austrian Grand Prix,2026-06-28,Mercedes,40.0,1,3,2,Finished
+8,Austrian Grand Prix,2026-06-28,Red Bull,26.0,2,6,2,Finished
+8,Austrian Grand Prix,2026-06-28,McLaren,18.0,4,7,2,Finished
+8,Austrian Grand Prix,2026-06-28,Ferrari,14.0,5,8,2,Finished
+8,Austrian Grand Prix,2026-06-28,RB F1 Team,3.0,9,10,2,+1 Lap
+8,Austrian Grand Prix,2026-06-28,Alpine F1 Team,0.0,13,15,2,+1 Lap
+8,Austrian Grand Prix,2026-06-28,Aston Martin,0.0,18,19,2,"+3 Laps, ERS"
+8,Austrian Grand Prix,2026-06-28,Audi,0.0,11,12,2,+1 Lap
+8,Austrian Grand Prix,2026-06-28,Cadillac,0.0,21,22,2,Brakes
+8,Austrian Grand Prix,2026-06-28,Haas F1 Team,0.0,14,16,2,"+1 Lap, +2 Laps"
+8,Austrian Grand Prix,2026-06-28,Williams,0.0,17,20,2,"+2 Laps, Electrical"
+9,British Grand Prix,2026-07-05,Ferrari,40.0,1,3,2,Finished
+9,British Grand Prix,2026-07-05,Mercedes,18.0,2,15,2,Finished
+9,British Grand Prix,2026-07-05,RB F1 Team,14.0,6,7,2,Finished
+9,British Grand Prix,2026-07-05,McLaren,12.0,4,11,2,Finished
+9,British Grand Prix,2026-07-05,Red Bull,10.0,5,20,2,"Finished, Spun off"
+9,British Grand Prix,2026-07-05,Audi,4.0,8,22,2,"Finished, Gearbox"
+9,British Grand Prix,2026-07-05,Alpine F1 Team,3.0,9,10,2,Finished
+9,British Grand Prix,2026-07-05,Aston Martin,0.0,18,19,2,+1 Lap
+9,British Grand Prix,2026-07-05,Cadillac,0.0,14,16,2,Finished
+9,British Grand Prix,2026-07-05,Haas F1 Team,0.0,12,13,2,Finished
+9,British Grand Prix,2026-07-05,Williams,0.0,17,21,2,"+1 Lap, Collision damage"
+10,Belgian Grand Prix,2026-07-19,Ferrari,30.0,2,4,2,Finished
+10,Belgian Grand Prix,2026-07-19,Mercedes,25.0,1,22,2,"Collision, Finished"
+10,Belgian Grand Prix,2026-07-19,Red Bull,23.0,3,6,2,Finished
+10,Belgian Grand Prix,2026-07-19,McLaren,16.0,5,7,2,Finished
+10,Belgian Grand Prix,2026-07-19,Audi,4.0,8,13,2,Finished
+10,Belgian Grand Prix,2026-07-19,RB F1 Team,2.0,9,12,2,Finished
+10,Belgian Grand Prix,2026-07-19,Alpine F1 Team,1.0,10,11,2,Finished
+10,Belgian Grand Prix,2026-07-19,Aston Martin,0.0,19,20,2,"+2 Laps, Gearbox"
+10,Belgian Grand Prix,2026-07-19,Cadillac,0.0,18,21,2,"+1 Lap, Suspension"
+10,Belgian Grand Prix,2026-07-19,Haas F1 Team,0.0,14,17,2,Finished
+10,Belgian Grand Prix,2026-07-19,Williams,0.0,15,16,2,Finished
+11,Hungarian Grand Prix,2026-07-26,Red Bull,26.0,2,6,2,Finished
+11,Hungarian Grand Prix,2026-07-26,McLaren,25.0,1,20,2,"Finished, Gearbox"
+11,Hungarian Grand Prix,2026-07-26,Ferrari,22.0,4,5,2,Finished
+11,Hungarian Grand Prix,2026-07-26,Mercedes,21.0,3,7,2,Finished
+11,Hungarian Grand Prix,2026-07-26,RB F1 Team,5.0,8,10,2,+1 Lap
+11,Hungarian Grand Prix,2026-07-26,Audi,2.0,9,11,2,+1 Lap
+11,Hungarian Grand Prix,2026-07-26,Alpine F1 Team,0.0,12,15,2,"+1 Lap, +2 Laps"
+11,Hungarian Grand Prix,2026-07-26,Aston Martin,0.0,13,14,2,+1 Lap
+11,Hungarian Grand Prix,2026-07-26,Cadillac,0.0,21,22,2,"Brakes, Suspension"
+11,Hungarian Grand Prix,2026-07-26,Haas F1 Team,0.0,16,19,2,+2 Laps
+11,Hungarian Grand Prix,2026-07-26,Williams,0.0,17,18,2,+2 Laps

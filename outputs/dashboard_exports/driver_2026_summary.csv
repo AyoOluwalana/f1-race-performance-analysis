@@ -1,23 +1,23 @@
-driver_name,races,total_points,wins,podiums,top_10_finishes,average_finish_position
-Andrea Kimi Antonelli,10,183.0,6,8,8,4.2
-Lewis Hamilton,10,139.0,1,5,10,3.7
-George Russell,10,128.0,2,5,7,6.9
-Charles Leclerc,10,109.0,1,4,8,6.3
-Max Verstappen,10,82.0,0,3,7,8.9
-Lando Norris,10,77.0,0,2,7,9.0
-Oscar Piastri,10,75.0,0,2,6,8.6
-Isack Hadjar,10,60.0,0,0,7,9.4
-Pierre Gasly,10,41.0,0,1,7,9.6
-Liam Lawson,10,34.0,0,0,7,9.8
-Arvid Lindblad,10,20.0,0,0,6,11.3
-Franco Colapinto,10,20.0,0,0,6,11.0
-Oliver Bearman,10,17.0,0,0,3,13.2
-Gabriel Bortoleto,10,10.0,0,0,3,11.7
-Carlos Sainz,10,6.0,0,0,3,13.8
-Alexander Albon,10,5.0,0,0,2,16.4
-Esteban Ocon,10,3.0,0,0,2,13.0
-Fernando Alonso,10,1.0,0,0,1,17.2
-Lance Stroll,10,0.0,0,0,0,18.6
-Nico Hülkenberg,10,0.0,0,0,0,15.5
-Sergio Pérez,10,0.0,0,0,0,16.6
-Valtteri Bottas,10,0.0,0,0,0,18.3
+driver_name,constructor_name,races,total_points,wins,podiums,top_10_finishes,average_finish_position
+Andrea Kimi Antonelli,Mercedes,11,198.0,6,9,9,4.090909090909091
+Lewis Hamilton,Ferrari,11,149.0,1,5,11,3.8181818181818183
+George Russell,Mercedes,11,134.0,2,5,8,6.909090909090909
+Charles Leclerc,Ferrari,11,121.0,1,4,9,6.090909090909091
+Lando Norris,McLaren,11,102.0,1,3,8,8.272727272727273
+Max Verstappen,Red Bull,11,100.0,0,4,8,8.272727272727273
+Oscar Piastri,McLaren,11,75.0,0,2,6,9.636363636363637
+Isack Hadjar,Red Bull,11,68.0,0,0,8,9.090909090909092
+Pierre Gasly,Alpine F1 Team,11,41.0,0,1,7,9.818181818181818
+Liam Lawson,RB F1 Team,11,38.0,0,0,8,9.636363636363637
+Arvid Lindblad,RB F1 Team,11,21.0,0,0,7,11.181818181818182
+Franco Colapinto,Alpine F1 Team,11,20.0,0,0,6,11.363636363636363
+Oliver Bearman,Haas F1 Team,11,17.0,0,0,3,13.727272727272727
+Gabriel Bortoleto,Audi,11,10.0,0,0,3,11.636363636363637
+Carlos Sainz,Williams,11,6.0,0,0,3,14.181818181818182
+Alexander Albon,Williams,11,5.0,0,0,2,16.454545454545453
+Esteban Ocon,Haas F1 Team,11,3.0,0,0,2,13.272727272727273
+Nico Hülkenberg,Audi,11,2.0,0,0,1,14.909090909090908
+Fernando Alonso,Aston Martin,11,1.0,0,0,1,16.90909090909091
+Lance Stroll,Aston Martin,11,0.0,0,0,0,18.09090909090909
+Sergio Pérez,Cadillac,11,0.0,0,0,0,17.0
+Valtteri Bottas,Cadillac,11,0.0,0,0,0,18.636363636363637
