@@ -3,4 +3,5 @@
 __pycache__/
 .ipynb_checkpoints/
 data/downloads
-notebooks/01_data_inventory.ipynb
+data/notebooks/01_data_inventory.ipynb
+outputs/f1_race_performance_dashboard.pbix

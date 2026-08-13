@@ -1,11 +1,11 @@
 year,round,race_name,driver_name,constructor_name,grid_position,positionOrder,position_change,status
 2012,18,Abu Dhabi Grand Prix,Sebastian Vettel,Red Bull,24,3,21,Finished
-2011,12,Belgian Grand Prix,Michael Schumacher,Mercedes,24,5,19,Finished
 2014,11,Hungarian Grand Prix,Lewis Hamilton,Mercedes,22,3,19,Finished
-2019,11,German Grand Prix,Sebastian Vettel,Ferrari,20,2,18,Finished
+2011,12,Belgian Grand Prix,Michael Schumacher,Mercedes,24,5,19,Finished
 2021,15,Russian Grand Prix,Max Verstappen,Red Bull,20,2,18,Finished
-2007,6,Canadian Grand Prix,Heikki Kovalainen,Renault,22,4,18,Finished
-2010,6,Monaco Grand Prix,Fernando Alonso,Ferrari,24,6,18,Finished
 2016,13,Belgian Grand Prix,Lewis Hamilton,Mercedes,21,3,18,Finished
-2016,15,Singapore Grand Prix,Sebastian Vettel,Ferrari,22,5,17,Finished
+2019,11,German Grand Prix,Sebastian Vettel,Ferrari,20,2,18,Finished
+2010,6,Monaco Grand Prix,Fernando Alonso,Ferrari,24,6,18,Finished
+2007,6,Canadian Grand Prix,Heikki Kovalainen,Renault,22,4,18,Finished
 2014,10,German Grand Prix,Lewis Hamilton,Mercedes,20,3,17,Finished
+2019,20,Brazilian Grand Prix,Carlos Sainz,McLaren,20,3,17,Finished

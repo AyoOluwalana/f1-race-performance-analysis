@@ -7960,10 +7960,10 @@ resultId,raceId,driverId,constructorId,number,grid,position,positionText,positio
 27311,1172,846,1,1,4.0,2.0,2,2,18.0,57,+3.264,5602537.0,35.0,1.0,1:31.869,,1.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Lando Norris,NOR,British,McLaren,British,Finished,True,False,4,2
 27312,1172,857,1,81,7.0,3.0,3,3,15.0,57,+27.092,5626365.0,30.0,2.0,1:31.949,,1.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Oscar Piastri,PIA,Australian,McLaren,British,Finished,True,False,7,4
 27313,1172,847,131,63,5.0,4.0,4,4,12.0,57,+43.051,5642324.0,53.0,4.0,1:32.446,,1.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,George Russell,RUS,British,Mercedes,German,Finished,True,False,5,1
-27314,1172,830,9,3,2.0,5.0,5,5,10.0,57,+43.949,5643222.0,24.0,9.0,1:33.110,,1.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Max Verstappen,VER,Dutch,Red Bull,Austrian,Finished,True,False,2,-3
-27315,1172,844,6,16,3.0,6.0,6,6,8.0,57,+44.245,5643518.0,44.0,5.0,1:32.515,,1.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Charles Leclerc,LEC,Monegasque,Ferrari,Italian,Finished,True,False,3,-3
-27316,1172,1,6,44,6.0,7.0,7,7,6.0,57,+53.753,5653026.0,29.0,6.0,1:32.676,,1.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Lewis Hamilton,HAM,British,Ferrari,Italian,Finished,True,False,6,-1
-27317,1172,861,214,43,8.0,8.0,8,8,4.0,57,+61.871,5661144.0,33.0,8.0,1:33.035,,1.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Franco Colapinto,COL,Argentinian ,Alpine F1 Team,French,Finished,True,False,8,0
+27314,1172,830,9,3,2.0,5.0,5,5,10.0,57,+48.949,5648222.0,24.0,9.0,1:33.110,,1.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Max Verstappen,VER,Dutch,Red Bull,Austrian,Finished,True,False,2,-3
+27315,1172,1,6,44,6.0,6.0,6,6,8.0,57,+53.753,5653026.0,29.0,6.0,1:32.676,,1.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Lewis Hamilton,HAM,British,Ferrari,Italian,Finished,True,False,6,0
+27316,1172,861,214,43,8.0,7.0,7,7,6.0,57,+61.871,5661144.0,33.0,8.0,1:33.035,,1.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Franco Colapinto,COL,Argentinian ,Alpine F1 Team,French,Finished,True,False,8,1
+27317,1172,844,6,16,3.0,8.0,8,8,4.0,57,+64.245,5663518.0,44.0,5.0,1:32.515,,1.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Charles Leclerc,LEC,Monegasque,Ferrari,Italian,Finished,True,False,3,-5
 27318,1172,832,3,55,13.0,9.0,9,9,2.0,57,+82.072,5681345.0,30.0,7.0,1:33.026,,1.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Carlos Sainz,SAI,Spanish,Williams,British,Finished,True,False,13,4
 27319,1172,848,3,23,15.0,10.0,10,10,1.0,57,+90.972,5690245.0,30.0,13.0,1:33.784,,1.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Alexander Albon,ALB,Thai,Williams,British,Finished,True,False,15,5
 27320,1172,860,210,87,12.0,11.0,11,11,0.0,56,,,28.0,12.0,1:33.744,,11.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Oliver Bearman,BEA,British,Haas F1 Team,American,+1 Lap,True,False,12,1
@@ -7974,7 +7974,7 @@ resultId,raceId,driverId,constructorId,number,grid,position,positionText,positio
 27325,1172,815,216,11,20.0,16.0,16,16,0.0,56,,,31.0,21.0,1:34.895,,11.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Sergio Pérez,PER,Mexican,Cadillac,American,+1 Lap,True,False,20,4
 27326,1172,840,117,18,18.0,17.0,17,17,0.0,56,,,56.0,17.0,1:34.716,,11.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Lance Stroll,STR,Canadian,Aston Martin,British,+1 Lap,True,False,18,1
 27327,1172,822,216,77,19.0,18.0,18,18,0.0,55,,,16.0,22.0,1:36.080,,12.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Valtteri Bottas,BOT,Finnish,Cadillac,American,+2 Laps,True,False,19,1
-27328,1172,807,217,27,10.0,19.0,R,19,0.0,7,,,4.0,15.0,1:34.523,,10.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Nico Hülkenberg,HUL,German,Audi,German,Electrical,True,False,10,-9
+27328,1172,807,217,27,10.0,19.0,R,19,0.0,7,,,4.0,15.0,1:34.523,,25.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Nico Hülkenberg,HUL,German,Audi,German,Overheating,True,False,10,-9
 27329,1172,859,215,30,11.0,20.0,R,20,0.0,6,,,3.0,18.0,1:34.814,,6.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Liam Lawson,LAW,New Zealander,RB F1 Team,Italian,Gearbox,True,False,11,-9
 27330,1172,842,214,10,9.0,21.0,R,21,0.0,4,,,4.0,20.0,1:34.856,,4.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Pierre Gasly,GAS,French,Alpine F1 Team,French,Collision,True,False,9,-12
 27331,1172,865,9,6,22.0,22.0,R,22,0.0,4,,,4.0,19.0,1:34.833,,3.0,2026,4,Miami Grand Prix,2026-05-03,2026-05-02,Race,Isack Hadjar,HAD,French,Red Bull,Austrian,Accident,True,False,22,0
@@ -8029,20 +8029,20 @@ resultId,raceId,driverId,constructorId,number,grid,position,positionText,positio
 27380,1175,857,1,81,7.0,5.0,5,5,10.0,66,+58.661,5606766.0,46.0,8.0,1:20.835,,1.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Oscar Piastri,PIA,Australian,McLaren,British,Finished,True,False,7,2
 27381,1175,865,9,6,6.0,6.0,6,6,8.0,65,,,60.0,2.0,1:20.150,,11.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Isack Hadjar,HAD,French,Red Bull,Austrian,+1 Lap,True,False,6,0
 27382,1175,842,214,10,14.0,7.0,7,7,6.0,65,,,43.0,13.0,1:21.960,,11.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Pierre Gasly,GAS,French,Alpine F1 Team,French,+1 Lap,True,False,14,7
-27383,1175,861,214,43,13.0,8.0,8,8,4.0,65,,,43.0,16.0,1:22.449,,11.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Franco Colapinto,COL,Argentinian ,Alpine F1 Team,French,+1 Lap,True,False,13,5
-27384,1175,859,215,30,8.0,9.0,9,9,2.0,65,,,45.0,17.0,1:22.691,,11.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Liam Lawson,LAW,New Zealander,RB F1 Team,Italian,+1 Lap,True,False,8,-1
-27385,1175,866,215,41,11.0,10.0,10,10,1.0,65,,,45.0,12.0,1:21.914,,11.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Arvid Lindblad,LIN,British,RB F1 Team,Italian,+1 Lap,True,False,11,1
+27383,1175,859,215,30,8.0,8.0,8,8,4.0,65,,,45.0,17.0,1:22.691,,11.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Liam Lawson,LAW,New Zealander,RB F1 Team,Italian,+1 Lap,True,False,8,0
+27384,1175,866,215,41,11.0,9.0,9,9,2.0,65,,,45.0,12.0,1:21.914,,11.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Arvid Lindblad,LIN,British,RB F1 Team,Italian,+1 Lap,True,False,11,2
+27385,1175,861,214,43,13.0,10.0,10,10,1.0,65,,,43.0,16.0,1:22.449,,11.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Franco Colapinto,COL,Argentinian ,Alpine F1 Team,French,+1 Lap,True,False,13,3
 27386,1175,864,217,5,12.0,11.0,11,11,0.0,64,,,55.0,9.0,1:21.446,,12.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Gabriel Bortoleto,BOR,Brazilian,Audi,German,+2 Laps,True,False,12,1
 27387,1175,832,3,55,16.0,12.0,12,12,0.0,64,,,58.0,14.0,1:22.061,,12.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Carlos Sainz,SAI,Spanish,Williams,British,+2 Laps,True,False,16,4
 27388,1175,839,210,31,17.0,13.0,13,13,0.0,64,,,63.0,10.0,1:21.643,,12.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Esteban Ocon,OCO,French,Haas F1 Team,American,+2 Laps,True,False,17,4
 27389,1175,815,216,11,19.0,14.0,14,14,0.0,63,,,43.0,18.0,1:22.820,,13.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Sergio Pérez,PER,Mexican,Cadillac,American,+3 Laps,True,False,19,5
 27390,1175,844,6,16,10.0,15.0,15,15,0.0,62,,,47.0,5.0,1:20.379,,9.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Charles Leclerc,LEC,Monegasque,Ferrari,Italian,Hydraulics,True,False,10,-5
-27391,1175,863,131,12,3.0,16.0,16,16,0.0,61,,,46.0,7.0,1:20.704,,10.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Andrea Kimi Antonelli,ANT,Italian,Mercedes,German,Electrical,True,False,3,-13
-27392,1175,860,210,87,15.0,17.0,17,17,0.0,60,,,43.0,15.0,1:22.419,,5.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Oliver Bearman,BEA,British,Haas F1 Team,American,Engine,True,False,15,-2
+27391,1175,863,131,12,3.0,16.0,16,16,0.0,61,,,46.0,7.0,1:20.704,,5.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Andrea Kimi Antonelli,ANT,Italian,Mercedes,German,Engine,True,False,3,-13
+27392,1175,860,210,87,15.0,17.0,17,17,0.0,60,,,43.0,15.0,1:22.419,,10.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Oliver Bearman,BEA,British,Haas F1 Team,American,Electrical,True,False,15,-2
 27393,1175,848,3,23,18.0,18.0,R,18,0.0,55,,,54.0,11.0,1:21.744,,45.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Alexander Albon,ALB,Thai,Williams,British,+11 Laps,True,False,18,0
 27394,1175,4,117,14,22.0,19.0,R,19,0.0,37,,,27.0,20.0,1:25.366,,84.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Fernando Alonso,ALO,Spanish,Aston Martin,British,Battery,True,False,22,3
-27395,1175,807,217,27,9.0,20.0,R,20,0.0,29,,,2.0,19.0,1:23.447,,5.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Nico Hülkenberg,HUL,German,Audi,German,Engine,True,False,9,-11
-27396,1175,822,216,77,20.0,21.0,R,21,0.0,15,,,3.0,21.0,1:25.745,,5.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Valtteri Bottas,BOT,Finnish,Cadillac,American,Engine,True,False,20,-1
+27395,1175,807,217,27,9.0,20.0,R,20,0.0,29,,,2.0,19.0,1:23.447,,143.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Nico Hülkenberg,HUL,German,Audi,German,Safety switch,True,False,9,-11
+27396,1175,822,216,77,20.0,21.0,R,21,0.0,15,,,3.0,21.0,1:25.745,,25.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Valtteri Bottas,BOT,Finnish,Cadillac,American,Overheating,True,False,20,-1
 27397,1175,840,117,18,21.0,22.0,R,22,0.0,5,,,3.0,22.0,1:25.904,,6.0,2026,7,Barcelona-Catalunya Grand Prix,2026-06-14,,Race,Lance Stroll,STR,Canadian,Aston Martin,British,Gearbox,True,False,21,-1
 27398,1176,847,131,63,1.0,1.0,1,1,25.0,71,1:26:37.979,5197979.0,49.0,6.0,1:10.683,,1.0,2026,8,Austrian Grand Prix,2026-06-28,,Race,George Russell,RUS,British,Mercedes,German,Finished,True,False,1,0
 27399,1176,830,9,3,5.0,2.0,2,2,18.0,71,+1.611,5199590.0,57.0,2.0,1:10.483,,1.0,2026,8,Austrian Grand Prix,2026-06-28,,Race,Max Verstappen,VER,Dutch,Red Bull,Austrian,Finished,True,False,5,3

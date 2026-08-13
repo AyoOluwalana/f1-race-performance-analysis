@@ -8044,7 +8044,6 @@ year,raceId,round,race_name,driver_name,code,constructor_name,qualifying_positio
 2026,1172,4,Miami Grand Prix,Oscar Piastri,PIA,McLaren,7,1:29.920,1:28.332,1:28.500
 2026,1172,4,Miami Grand Prix,Franco Colapinto,COL,Alpine F1 Team,8,1:29.584,1:28.975,1:28.762
 2026,1172,4,Miami Grand Prix,Pierre Gasly,GAS,Alpine F1 Team,9,1:29.914,1:29.070,1:28.810
-2026,1172,4,Miami Grand Prix,Isack Hadjar,HAD,Red Bull,9,\N,1:28.941,1:28.789
 2026,1172,4,Miami Grand Prix,Nico Hülkenberg,HUL,Audi,10,1:29.645,1:29.439,\N
 2026,1172,4,Miami Grand Prix,Liam Lawson,LAW,RB F1 Team,11,1:29.595,1:29.499,\N
 2026,1172,4,Miami Grand Prix,Oliver Bearman,BEA,Haas F1 Team,12,1:29.340,1:29.567,\N
@@ -8057,6 +8056,7 @@ year,raceId,round,race_name,driver_name,code,constructor_name,qualifying_positio
 2026,1172,4,Miami Grand Prix,Valtteri Bottas,BOT,Cadillac,19,1:31.629,\N,\N
 2026,1172,4,Miami Grand Prix,Sergio Pérez,PER,Cadillac,20,1:31.967,\N,\N
 2026,1172,4,Miami Grand Prix,Gabriel Bortoleto,BOR,Audi,21,1:33.737,\N,\N
+2026,1172,4,Miami Grand Prix,Isack Hadjar,HAD,Red Bull,22,\N,1:28.941,1:28.789
 2026,1173,5,Canadian Grand Prix,George Russell,RUS,Mercedes,1,1:13.953,1:13.079,1:12.578
 2026,1173,5,Canadian Grand Prix,Andrea Kimi Antonelli,ANT,Mercedes,2,1:13.380,1:13.076,1:12.646
 2026,1173,5,Canadian Grand Prix,Lando Norris,NOR,McLaren,3,1:13.503,1:13.049,1:12.729
